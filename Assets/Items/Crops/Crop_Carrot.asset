@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 324809cc3e7cecd41b623cfff32956e5, type: 3}
+  m_Name: Crop_Carrot
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "c\xE2y Carrot"
+  needsWater: 1
+  baseExpPerHour: 1
+  dryGrowthMultiplier: 0
+  stagePrefabs:
+  - {fileID: 4167111540124134384, guid: 27373d9ac61a11d41a6dd83098d92bca, type: 3}
+  - {fileID: 622632522187791292, guid: 246c2cb5a84369d48997246651ff3988, type: 3}
+  - {fileID: 5688499395228418791, guid: 671b17151ea79d84fa07ea0cb41e5e51, type: 3}
+  expPerStage:
+  - 24
+  - 36
+  canRegrow: 0
+  isWaterCrop: 0
+  requireFloodedSoil: 1
+  regrowStageIndex: 1
+  regrowExp: 24
+  blocksPlayer: 0
+  requiresTrellis: 0
+  isMultiHarvest: 0
+  regrowTime: 24
+  harvestTool: 0
+  harvestItem: {fileID: 11400000, guid: 30437a6da14ec914a989cee723dfb06d, type: 2}
+  minYield: 1
+  maxYield: 2
+  mutationChanceMultiplier: 1
+  possibleMutations:
+  - {fileID: 11400000, guid: c4c0e36e45c6d6946b537968a29fbd23, type: 2}
+  - {fileID: 11400000, guid: 869adec68b9594947a475fe79d4a5efb, type: 2}
+  - {fileID: 11400000, guid: dbd9de67a055ce74db20fbb1e4c13b34, type: 2}

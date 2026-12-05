@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Seashell
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "V\u1ECF S\xF2"
+  icon: {fileID: 5296430993111151856, guid: b5c267bca6d5bb245aefd66e2407f412, type: 3}
+  toolType: 0
+  isStackable: 1
+  description: "V\u1ECF s\xF2 \u0111\u1EB9p d\u1EA1t v\xE0o b\u1EDD c\xE1t sau m\u1ED7i \u0111\u1EE3t th\u1EE7y tri\u1EC1u, b\xE1n \u0111\u01B0\u1EE3c \u1EDF ch\u1EE3."
+  equipmentSlot: 0
+  isConsumable: 0
+  axeDamage: 1
+  miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  attackDamage: 0
+  attackRange: 2.2
+  attackCooldown: 0.45
+  attackKnockback: 6
+  pickupPrefab: {fileID: 9211821537032832616, guid: 48706605b369b6f45a1edb70a873f33a, type: 3}
+  cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 56
+  sellPrice: 28
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
+  healAmount: 0
+  staminaRestoreAmount: 0
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 0

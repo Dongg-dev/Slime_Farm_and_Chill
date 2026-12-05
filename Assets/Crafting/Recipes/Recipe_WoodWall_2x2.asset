@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58a5990bbf77109418148f705a20374a, type: 3}
+  m_Name: Recipe_WoodWall_2x2
+  m_EditorClassIdentifier: Assembly-CSharp::CraftingRecipe
+  recipeName: 
+  category: 1
+  description: "T\u01B0\u1EDDng g\u1ED7 2m x 2.8m b\xE1m v\xE0o c\u1EA1nh s\xE0n."
+  isBasicRecipe: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 0d6f522ee6c919f418d2fad9bcd05774, type: 2}
+    amount: 5
+  - item: {fileID: 11400000, guid: 1a2957a54a40d0c4f98f72b49c2a2e17, type: 2}
+    amount: 2
+  resultItem: {fileID: 11400000, guid: 0f62c9219a758af42944f1f2ae6c6895, type: 2}
+  resultAmount: 1

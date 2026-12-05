@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c2e33657eebb8e449b769236ecdcbd45, type: 3}
+  m_Name: Mutation_SpecialStat
+  m_EditorClassIdentifier: Assembly-CSharp::CropMutationData
+  mutationName: "Tinh T\xFA"
+  mutationType: 2
+  mutationChance: 0.02
+  uiBadgeColor: {r: 0.45, g: 0.88, b: 1, a: 1}
+  minVisibleStage: 0
+  minScale: 1.1
+  maxScale: 1.45
+  scaleRarityExponent: 1
+  sizeToSellValueFactor: 0.75
+  sizeToYieldFactor: 0
+  sizeToStatFactor: 0.35
+  sizeToEffectFactor: 0.4
+  overrideMaterial: {fileID: 0}
+  overrideColor: 1
+  mutationColor: {r: 0.6, g: 0.88, b: 1, a: 1}
+  enableEmission: 1
+  emissionColor: {r: 0.42000002, g: 1.12, b: 1.4, a: 1.4}
+  replacementPrefab: {fileID: 1777743347543541622, guid: 8de28882f9be2804aa828bc43b53b170, type: 3}
+  replaceOnlyAtMatureStage: 1
+  glowVfxPrefab: {fileID: 2583820367303171488, guid: 8101cb40bc54bc24d9af36170c7d475f, type: 3}
+  useProceduralGlowParticles: 0
+  glowParticleColor: {r: 0.35, g: 0.9, b: 1, a: 1}
+  glowParticleRate: 18
+  harvestAsNormalItem: 0
+  fixedHarvestAmount: 1
+  baseYieldMultiplier: 1
+  bonusYieldAmount: 0
+  baseSellMultiplier: 1.35
+  baseBonusNutrition: 4
+  baseBonusHealAmount: 3
+  minRolledEffects: 1
+  maxRolledEffects: 0
+  extraEffectBaseChance: 0.35
+  extraEffectChanceDecay: 0.32
+  possibleEffects:
+  - effectType: 3
+    customLabel: 
+    minValue: 5
+    maxValue: 12
+    minDuration: 8
+    maxDuration: 18
+    triggerChance: 0.85
+    isPercent: 1
+  - effectType: 4
+    customLabel: 
+    minValue: 5
+    maxValue: 12
+    minDuration: 8
+    maxDuration: 16
+    triggerChance: 0.75
+    isPercent: 1
+  - effectType: 5
+    customLabel: 
+    minValue: 3
+    maxValue: 10
+    minDuration: 10
+    maxDuration: 20
+    triggerChance: 0.85
+    isPercent: 0
+  - effectType: 6
+    customLabel: 
+    minValue: 4
+    maxValue: 10
+    minDuration: 8
+    maxDuration: 15
+    triggerChance: 0.8
+    isPercent: 0
+  - effectType: 1
+    customLabel: 
+    minValue: 5
+    maxValue: 12
+    minDuration: 0
+    maxDuration: 0
+    triggerChance: 0.85
+    isPercent: 0
+  - effectType: 2
+    customLabel: 
+    minValue: 6
+    maxValue: 14
+    minDuration: 0
+    maxDuration: 0
+    triggerChance: 0.85
+    isPercent: 0
+  - effectType: 7
+    customLabel: 
+    minValue: 10
+    maxValue: 25
+    minDuration: 0
+    maxDuration: 0
+    triggerChance: 0.75
+    isPercent: 1

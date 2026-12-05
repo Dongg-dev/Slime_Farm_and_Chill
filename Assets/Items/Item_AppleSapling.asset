@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_AppleSapling
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "C\xE2y gi\u1ED1ng T\xE1o"
+  icon: {fileID: 0}
+  toolType: 8
+  isStackable: 1
+  description: 
+  equipmentSlot: 0
+  isConsumable: 0
+  cropData: {fileID: 0}
+  fruitTreeData: {fileID: 11400000, guid: 40afbb89b8c7f514188dcb964c8646a3, type: 2}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 60
+  sellPrice: 30
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 0

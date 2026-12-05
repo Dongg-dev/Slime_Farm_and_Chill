@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 324809cc3e7cecd41b623cfff32956e5, type: 3}
+  m_Name: Crop_Grape
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "C\xE2y Nho Leo"
+  needsWater: 1
+  baseExpPerHour: 1.15
+  dryGrowthMultiplier: 0
+  stagePrefabs:
+  - {fileID: 8385242691698247383, guid: 5e822d9fbd2ecf840af2f52840d05e11, type: 3}
+  - {fileID: 3295741266095159817, guid: 691dc45211a7f3c4695e773e7e53e039, type: 3}
+  - {fileID: 7432572421244506808, guid: 7fc0d43d331ee2d45b4ccbf1bb012909, type: 3}
+  expPerStage: []
+  canRegrow: 1
+  isWaterCrop: 0
+  requireFloodedSoil: 1
+  regrowStageIndex: 1
+  regrowExp: 20
+  blocksPlayer: 1
+  requiresTrellis: 1
+  isMultiHarvest: 1
+  regrowTime: 20
+  harvestTool: 0
+  harvestItem: {fileID: 11400000, guid: 8aa38d657e2f2eb4895e5b5a03fd4211, type: 2}
+  minYield: 1
+  maxYield: 1
+  mutationChanceMultiplier: 1.2
+  possibleMutations:
+  - {fileID: 11400000, guid: c4c0e36e45c6d6946b537968a29fbd23, type: 2}
+  - {fileID: 11400000, guid: 869adec68b9594947a475fe79d4a5efb, type: 2}
+  - {fileID: 11400000, guid: dbd9de67a055ce74db20fbb1e4c13b34, type: 2}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58a5990bbf77109418148f705a20374a, type: 3}
+  m_Name: Recipe_WoodFloor_2x2
+  m_EditorClassIdentifier: Assembly-CSharp::CraftingRecipe
+  recipeName: 
+  category: 1
+  description: "S\xE0n g\u1ED7 n\u1EC1n m\xF3ng 2m x 2m."
+  isBasicRecipe: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 0d6f522ee6c919f418d2fad9bcd05774, type: 2}
+    amount: 4
+  - item: {fileID: 11400000, guid: 1a2957a54a40d0c4f98f72b49c2a2e17, type: 2}
+    amount: 1
+  resultItem: {fileID: 11400000, guid: 34fbf4aff90305842a0fd4b9cc9b6ec8, type: 2}
+  resultAmount: 1

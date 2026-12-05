@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 272ba1dafc6047b41a875d0d68e299cd, type: 3}
+  m_Name: Recipe_SlimeSword
+  m_EditorClassIdentifier: Assembly-CSharp::ForgingRecipe
+  recipeName: "Ki\u1EBFm Nh\u1EF1a Slime"
+  description: "SlimeSword - V\u0169 kh\xED c\u01B0\u1EDDng h\xF3a b\u1EB1ng Nh\u1EF1a Slime v\u1EDBi s\xE1t th\u01B0\u01A1ng c\u1EF1c m\u1EA1nh v\xE0 \u0111\u1EA9y l\xF9i xa."
+  resultItem: {fileID: 11400000, guid: 9006d8b47c0aa3443a68f29b806760a4, type: 2}
+  resultAmount: 1
+  goldCost: 150
+  ingredients:
+  - item: {fileID: 11400000, guid: c2e807805e3be9f47b6a70d752aa8fad, type: 2}
+    amount: 4
+  - item: {fileID: 11400000, guid: 24df5ad2e5088c64d963aacdff16474d, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: 27ad9c04ee80a6a43b1eef51d4d064b9, type: 2}
+    amount: 5

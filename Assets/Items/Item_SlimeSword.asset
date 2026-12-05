@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_SlimeSword
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "Ki\u1EBFm Nh\u1EF1a Slime"
+  icon: {fileID: 0}
+  toolType: 9
+  isStackable: 0
+  description: "SlimeSword - V\u0169 kh\xED c\u01B0\u1EDDng h\xF3a b\u1EB1ng Nh\u1EF1a Slime v\u1EDBi s\xE1t th\u01B0\u01A1ng c\u1EF1c m\u1EA1nh v\xE0 \u0111\u1EA9y l\xF9i xa."
+  equipmentSlot: 0
+  isConsumable: 0
+  axeDamage: 1
+  miningPower: 1
+  attackDamage: 42
+  attackRange: 2.75
+  attackCooldown: 0.32
+  attackKnockback: 8.5
+  pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
+  cropData: {fileID: 0}
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 350
+  sellPrice: 175
+  healAmount: 0
+  staminaRestoreAmount: 0
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 175

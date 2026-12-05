@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_GrapeSeed
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "H\u1EA1t Gi\u1ED1ng Nho Leo"
+  icon: {fileID: 0}
+  toolType: 2
+  isStackable: 1
+  description: "H\u1EA1t gi\u1ED1ng Nho Leo (thu ho\u1EA1ch nhi\u1EC1u \u0111\u1EE3t). B\u1EAFt bu\u1ED9c d\u1EF1ng Khung Gi\xE0n G\u1ED7 tr\xEAn \xF4 \u0111\u1EA5t tr\u01B0\u1EDBc khi tr\u1ED3ng."
+  equipmentSlot: 0
+  isConsumable: 0
+  axeDamage: 1
+  miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  attackDamage: 0
+  attackRange: 2.2
+  attackCooldown: 0.45
+  attackKnockback: 6
+  pickupPrefab: {fileID: 0}
+  cropData: {fileID: 11400000, guid: 78be2a730547def439f8673d7eeb746b, type: 2}
+  requiresTrellis: 1
+  isMultiHarvest: 1
+  regrowTime: 20
+  trellisPrefab: {fileID: 0}
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 28
+  sellPrice: 14
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
+  healAmount: 0
+  staminaRestoreAmount: 0
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 14

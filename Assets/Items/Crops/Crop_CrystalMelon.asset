@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 324809cc3e7cecd41b623cfff32956e5, type: 3}
+  m_Name: Crop_CrystalMelon
+  m_EditorClassIdentifier: Assembly-CSharp::CropData
+  cropName: "D\u01B0a Pha L\xEA"
+  needsWater: 1
+  baseExpPerHour: 4
+  dryGrowthMultiplier: 0.25
+  stagePrefabs:
+  - {fileID: 5252237625784595137, guid: 029d0b3edada1b94291e6ded0f41df6b, type: 3}
+  - {fileID: 6879299533038175230, guid: 2ffef04464946cb468cf896bedf78db8, type: 3}
+  - {fileID: 7495187659506472841, guid: b3e89140a5c42d84a91902985943821b, type: 3}
+  expPerStage:
+  - 4
+  - 4
+  canRegrow: 1
+  isWaterCrop: 0
+  requireFloodedSoil: 1
+  regrowStageIndex: 1
+  regrowExp: 10
+  blocksPlayer: 0
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  harvestTool: 0
+  harvestItem: {fileID: 11400000, guid: 40a9c56daaf382d419f8422ea850af59, type: 2}
+  minYield: 1
+  maxYield: 2
+  mutationChanceMultiplier: 1.5
+  possibleMutations:
+  - {fileID: 11400000, guid: c4c0e36e45c6d6946b537968a29fbd23, type: 2}
+  - {fileID: 11400000, guid: 869adec68b9594947a475fe79d4a5efb, type: 2}
+  - {fileID: 11400000, guid: dbd9de67a055ce74db20fbb1e4c13b34, type: 2}

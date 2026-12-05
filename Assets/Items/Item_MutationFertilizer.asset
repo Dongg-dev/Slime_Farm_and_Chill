@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_MutationFertilizer
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "Ph\xE2n \u0110\u1ED9t Bi\u1EBFn"
+  icon: {fileID: 0}
+  toolType: 7
+  isStackable: 1
+  description: "MutationFertilizer - \u1EE6 k\xE8m Nh\u1EF1a Slime, t\u0103ng m\u1EA1nh +30% t\u1EC9 l\u1EC7 \u0111\u1ED9t bi\u1EBFn v\xE0 +25% t\u1ED1c \u0111\u1ED9 m\u1ECDc."
+  equipmentSlot: 0
+  isConsumable: 0
+  axeDamage: 1
+  attackDamage: 0
+  attackRange: 2.2
+  attackCooldown: 0.45
+  attackKnockback: 6
+  pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
+  cropData: {fileID: 0}
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 5
+  fertilizerExpMultiplier: 1.25
+  mutationChanceBonus: 0.3
+  growthSpeedBonus: 0.25
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 75
+  sellPrice: 35
+  healAmount: 0
+  staminaRestoreAmount: 0
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 35

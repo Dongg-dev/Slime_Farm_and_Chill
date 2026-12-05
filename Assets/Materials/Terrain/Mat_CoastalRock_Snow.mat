@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mat_CoastalRock_Snow
+  m_Shader: {fileID: 4800000, guid: dedb3215aff35ec409796e21ae7284a5, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AnimeSandBlend: 0
+    - _EnableWetSand: 1
+    - _LocalSnowOverride: 0
+    - _SandRippleScale: 1.8
+    - _SandRippleStrength: 0
+    - _Smoothness: 0.22
+    - _SnowDisplacement: 0.04
+    - _SnowEdgeSoftness: 0.14
+    - _SnowMinWorldY: -0.15
+    - _SnowNoiseScale: 0.25
+    - _SnowNoiseStrength: 0.24
+    - _SnowReceiveScale: 1.08
+    - _SnowRimStrength: 0.34
+    - _SnowSlopeThreshold: 0.44
+    - _SnowSmoothness: 0.36
+    - _SnowSparkleIntensity: 2.6
+    - _SparkleDensity: 22
+    - _SparkleFadeDistance: 55
+    - _SparkleIntensity: 0
+    - _SparkleSharpness: 22
+    - _SparkleThreshold: 0.74
+    - _WetSandLevel: -0.55
+    - _WetSandRange: 0.45
+    - _WetSandSmoothness: 0.62
+    m_Colors:
+    - _BaseColor: {r: 0.74, g: 0.68, b: 0.6, a: 1}
+    - _SandWarmColor: {r: 0.94, g: 0.78999996, b: 0.56, a: 1}
+    - _ShadowTint: {r: 0.55, g: 0.62, b: 0.78, a: 1}
+    - _SnowColor: {r: 0.97, g: 0.99, b: 1, a: 1}
+    - _SnowRimColor: {r: 0.86, g: 0.95, b: 1, a: 1}
+    - _SnowShadowTint: {r: 0.64, g: 0.78, b: 0.96, a: 1}
+    - _SnowSparkleColor: {r: 0.88, g: 0.96, b: 1, a: 1}
+    - _SparkleColor: {r: 1, g: 0.96, b: 0.82, a: 1}
+    - _WetSandColor: {r: 0.45, g: 0.46, b: 0.48, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

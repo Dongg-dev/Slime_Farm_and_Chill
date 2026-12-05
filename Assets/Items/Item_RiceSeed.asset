@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_RiceSeed
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "H\u1EA1t L\xFAa N\u01B0\u1EDBc"
+  icon: {fileID: 0}
+  toolType: 2
+  isStackable: 1
+  description: "Tr\u1ED3ng \u1EDF \xF4 \u0111\u1EA5t ng\u1EADp n\u01B0\u1EDBc, thu ho\u1EA1ch b\u1EB1ng Li\u1EC1m."
+  equipmentSlot: 0
+  isConsumable: 0
+  cropData: {fileID: 11400000, guid: 73b559a7d4fef7e42b2a8183ef03d69b, type: 2}
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 12
+  sellPrice: 6
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 0

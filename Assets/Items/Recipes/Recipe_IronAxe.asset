@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 272ba1dafc6047b41a875d0d68e299cd, type: 3}
+  m_Name: Recipe_IronAxe
+  m_EditorClassIdentifier: Assembly-CSharp::ForgingRecipe
+  recipeName: "R\xECu S\u1EAFt"
+  description: "IronAxe - L\u01B0\u1EE1i r\xECu s\u1EAFt s\u1EAFc b\xE9n gi\xFAp ch\u1EB7t \u0111\u1ED5 c\xE2y trong 1 nh\xE1t v\xE0 g\xE2y s\xE1t th\u01B0\u01A1ng cao."
+  resultItem: {fileID: 11400000, guid: 72364fbd49ce19e4e96922c027f4ee3d, type: 2}
+  resultAmount: 1
+  goldCost: 70
+  ingredients:
+  - item: {fileID: 11400000, guid: 0d6f522ee6c919f418d2fad9bcd05774, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: 24df5ad2e5088c64d963aacdff16474d, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: c2e807805e3be9f47b6a70d752aa8fad, type: 2}
+    amount: 2

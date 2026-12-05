@@ -1,0 +1,1697 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &377255271202674298
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3345420593352462650}
+  - component: {fileID: 7848312827059620622}
+  - component: {fileID: 6574153207211395806}
+  m_Layer: 0
+  m_Name: LidBandR
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3345420593352462650
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 377255271202674298}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.34, y: 0.09, z: -0.32}
+  m_LocalScale: {x: 0.08, y: 0.18, z: 0.7}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6692618445470653170}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &7848312827059620622
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 377255271202674298}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &6574153207211395806
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 377255271202674298}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 8762bb71e88f5bf4b9ddffa298994599, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &806894988908581229
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6692618445470653170}
+  m_Layer: 0
+  m_Name: LidPivot
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6692618445470653170
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 806894988908581229}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.48, z: 0.32}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 302577808575394903}
+  - {fileID: 6983953074459302100}
+  - {fileID: 2417278508453980099}
+  - {fileID: 3345420593352462650}
+  - {fileID: 1596176698162165792}
+  m_Father: {fileID: 18138973845859717}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &933291158619902582
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1596176698162165792}
+  - component: {fileID: 1544223076390518925}
+  - component: {fileID: 8224466037758852373}
+  m_Layer: 0
+  m_Name: LockClasp
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1596176698162165792
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 933291158619902582}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.02, z: -0.66}
+  m_LocalScale: {x: 0.14, y: 0.16, z: 0.05}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6692618445470653170}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &1544223076390518925
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 933291158619902582}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &8224466037758852373
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 933291158619902582}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 8762bb71e88f5bf4b9ddffa298994599, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &3286624118860220144
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2417278508453980099}
+  - component: {fileID: 5602096611792447726}
+  - component: {fileID: 1266721942662220523}
+  m_Layer: 0
+  m_Name: LidBandL
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2417278508453980099
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3286624118860220144}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.34, y: 0.09, z: -0.32}
+  m_LocalScale: {x: 0.08, y: 0.18, z: 0.7}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6692618445470653170}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &5602096611792447726
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3286624118860220144}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1266721942662220523
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3286624118860220144}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 8762bb71e88f5bf4b9ddffa298994599, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &4684864591929992532
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6983953074459302100}
+  - component: {fileID: 5559094494421086792}
+  - component: {fileID: 8897432759688856119}
+  m_Layer: 0
+  m_Name: LidCrown
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6983953074459302100
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4684864591929992532}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.18, z: -0.32}
+  m_LocalScale: {x: 0.98, y: 0.07, z: 0.54}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6692618445470653170}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &5559094494421086792
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4684864591929992532}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &8897432759688856119
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4684864591929992532}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 0f02bb76567028b46a06813815588f7e, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &5387048611759546671
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2737737931790708601}
+  - component: {fileID: 1099839974398937983}
+  - component: {fileID: 8163696709007108880}
+  m_Layer: 0
+  m_Name: ChestBase
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2737737931790708601
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5387048611759546671}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.24, z: 0}
+  m_LocalScale: {x: 1.02, y: 0.48, z: 0.64}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 18138973845859717}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &1099839974398937983
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5387048611759546671}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &8163696709007108880
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5387048611759546671}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 0f02bb76567028b46a06813815588f7e, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &5649366197487937311
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6055435416642287511}
+  - component: {fileID: 6048558934360879091}
+  - component: {fileID: 4674732563489738556}
+  m_Layer: 0
+  m_Name: BaseTrimL
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6055435416642287511
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5649366197487937311}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.34, y: 0.24, z: 0}
+  m_LocalScale: {x: 0.08, y: 0.5, z: 0.67}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 18138973845859717}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &6048558934360879091
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5649366197487937311}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &4674732563489738556
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5649366197487937311}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 8762bb71e88f5bf4b9ddffa298994599, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &9041014906100481756
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 302577808575394903}
+  - component: {fileID: 5859204873602678946}
+  - component: {fileID: 1636219887495701532}
+  m_Layer: 0
+  m_Name: LidPlank
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &302577808575394903
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9041014906100481756}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0.08, z: -0.32}
+  m_LocalScale: {x: 1.06, y: 0.16, z: 0.68}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 6692618445470653170}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &5859204873602678946
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9041014906100481756}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1636219887495701532
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9041014906100481756}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 20d65b0a0bbf97c45885626d3e1d1b7e, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &9153263386803299177
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6808535736965422065}
+  - component: {fileID: 3659916541911165743}
+  - component: {fileID: 1498858835535362704}
+  m_Layer: 0
+  m_Name: BaseTrimR
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6808535736965422065
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9153263386803299177}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.34, y: 0.24, z: 0}
+  m_LocalScale: {x: 0.08, y: 0.5, z: 0.67}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 18138973845859717}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &3659916541911165743
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9153263386803299177}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &1498858835535362704
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9153263386803299177}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 8762bb71e88f5bf4b9ddffa298994599, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 1
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!1 &9161458774476354537
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 18138973845859717}
+  - component: {fileID: 3136463113666382135}
+  - component: {fileID: 1079319973369698195}
+  - component: {fileID: 509234616645497099}
+  m_Layer: 0
+  m_Name: WoodenChestPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &18138973845859717
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9161458774476354537}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2737737931790708601}
+  - {fileID: 6055435416642287511}
+  - {fileID: 6808535736965422065}
+  - {fileID: 6692618445470653170}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &3136463113666382135
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9161458774476354537}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1.06, y: 0.72, z: 0.68}
+  m_Center: {x: 0, y: 0.36, z: 0}
+--- !u!114 &1079319973369698195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9161458774476354537}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f572dff64f6599242b309868708293c3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StorageChest
+  chestTitle: "R\u01B0\u01A1ng Ch\u1EE9a \u0110\u1ED3"
+  slotCapacity: 20
+  storedSlots:
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  - item: {fileID: 0}
+    amount: 0
+    mutationInstance:
+      sourceData: {fileID: 0}
+      mutationName: 
+      mutationType: 0
+      badgeColor: {r: 1, g: 0.85, b: 0.2, a: 1}
+      rolledScale: 1
+      fixedHarvestAmount: 0
+      yieldScaleMultiplier: 1
+      bonusYieldAmount: 0
+      sellScaleMultiplier: 1
+      rolledPriceMultiplier: 1
+      finalSellValue: 0
+      finalNutrition: 0
+      finalHealAmount: 0
+      effects: []
+      qualityScore: 0
+      rarity: 0
+    forgedData:
+      isForged: 0
+      blankRarity: 0
+      blankScore: 0
+      alloyName: 
+      alloyColor: {r: 1, g: 1, b: 1, a: 1}
+      customAlloyName: 
+      enhanceLevel: 0
+      safeEnhanceLimit: 2
+      successRateBonus: 0
+      baseDamage: 0
+      baseToolPower: 0
+      rolledDamage: 0
+      rolledToolPower: 0
+      rolledAttackSpeed: 1
+      specialTrait: 0
+      forgeScore: 0
+      rarity: 0
+    caughtFish:
+      isCaught: 0
+      weightKg: 0
+      lengthCm: 0
+      rarity: 0
+  lidPivot: {fileID: 6692618445470653170}
+  openLidAngleX: 70
+  lidRotateSpeed: 8
+  interactRadius: 2.8
+  interactKey: 102
+  interactPromptUI: {fileID: 0}
+  promptMessage: "Nh\u1EA5n [F] \u0111\u1EC3 M\u1EDF R\u01B0\u01A1ng"
+--- !u!114 &509234616645497099
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9161458774476354537}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8476df5e1c4595a4e94535989bd79e83, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DestructibleBuilding
+  sourceItem: {fileID: 11400000, guid: 2eb3e21d8dba9534a9079ea34ea1d19e, type: 2}
+  refundAmount: 1
+  isFoundation: 0
+  isWallOrSupport: 0
+  maxHits: 3
+  holdXDismantleDuration: 0.75

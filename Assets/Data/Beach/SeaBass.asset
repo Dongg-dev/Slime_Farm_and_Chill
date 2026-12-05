@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: SeaBass
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "C\xE1 V\u01B0\u1EE3c Bi\u1EC3n"
+  icon: {fileID: -7766527684160687934, guid: 378f05ad69f3f294d8fb5f00749f344e, type: 3}
+  toolType: 15
+  isStackable: 1
+  description: "C\xE1 bi\u1EC3n th\xE2n b\u1EA1c kh\u1ECFe kho\u1EAFn, \u0111\u1ED9 kh\xF3 trung b\xECnh khi c\xE2u ngo\xE0i kh\u01A1i."
+  equipmentSlot: 0
+  isConsumable: 1
+  axeDamage: 1
+  miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  attackDamage: 0
+  attackRange: 2.2
+  attackCooldown: 0.45
+  attackKnockback: 6
+  pickupPrefab: {fileID: 0}
+  cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 170
+  sellPrice: 85
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 1.5
+  maxWeight: 5
+  fightStrength: 18
+  staminaDuration: 16
+  rarityWeight: 42
+  healAmount: 22
+  staminaRestoreAmount: 32
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 0

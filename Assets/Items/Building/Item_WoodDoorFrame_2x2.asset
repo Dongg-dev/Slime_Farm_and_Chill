@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_WoodDoorFrame_2x2
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "C\u1EEDa Nh\xE0 G\u1ED7 2x2"
+  icon: {fileID: -9029231665357694688, guid: 977113e0473253d44af753e73d3dbcd2, type: 3}
+  toolType: 18
+  isStackable: 1
+  description: "Khung c\u1EEDa 2m x 2.8m c\xF3 c\xE1nh m\u1EDF \u0111\xF3ng b\u1EB1ng ph\xEDm F."
+  equipmentSlot: 0
+  isConsumable: 0
+  axeDamage: 1
+  miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  attackDamage: 0
+  attackRange: 2.2
+  attackCooldown: 0.45
+  attackKnockback: 6
+  pickupPrefab: {fileID: 0}
+  cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 4144354347021113803, guid: 81c148ab6fddf374e819aabe76bee95d, type: 3}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 1
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 25
+  sellPrice: 10
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
+  healAmount: 0
+  staminaRestoreAmount: 0
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 0

@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b604046ef532840a19b7f18c703727, type: 3}
+  m_Name: Tree_GoldenPeach
+  m_EditorClassIdentifier: Assembly-CSharp::FruitTreeData
+  treeName: "C\xE2y \u0110\xE0o Ti\xEAn"
+  minTreeSpacing: 3
+  baseExpPerHour: 2
+  stagePrefabs:
+  - {fileID: 1791071587830379218, guid: a42adfbcaab644940999891331f290fd, type: 3}
+  expPerStage:
+  - 3.5
+  - 3.5
+  maxFruits: 4
+  hoursPerFruit: 3
+  fruitVisualPrefab: {fileID: 2758185261590957948, guid: df608f7fc80023445887c667034ee53a, type: 3}
+  fruitPickupPrefab: {fileID: 1228264198024804167, guid: 83f3eec0414281b48a07ae7cae62f7a2, type: 3}
+  canopyHeight: 2.5
+  canopyRadius: 0.95
+  harvestItem: {fileID: 11400000, guid: 4c667b9e9a3eacf4cabc446c55797063, type: 2}
+  baseMutationChance: 0.12
+  possibleMutations:
+  - {fileID: 11400000, guid: c4c0e36e45c6d6946b537968a29fbd23, type: 2}
+  - {fileID: 11400000, guid: 869adec68b9594947a475fe79d4a5efb, type: 2}
+  - {fileID: 11400000, guid: dbd9de67a055ce74db20fbb1e4c13b34, type: 2}
+  hitsToChop: 3
+  woodLogPrefab: {fileID: 5618085170268660396, guid: a90f503a00929de458098debad939645, type: 3}
+  woodDropAmount: 2

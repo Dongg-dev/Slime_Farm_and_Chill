@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &324321321385638968
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8234621384407663107}
+  - component: {fileID: 2897234180765504865}
+  m_Layer: 0
+  m_Name: OceanFishSpawnerPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8234621384407663107
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324321321385638968}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2897234180765504865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 324321321385638968}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f12ae83cb2e80e46b2caabb948073a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FishShadowSpawner
+  waterVolume: {fileID: 0}
+  edgePadding: 1
+  swimDepthOffset: 0.25
+  minFishCount: 7
+  maxFishCount: 10
+  minRespawnDelay: 10
+  maxRespawnDelay: 15
+  fishShadowPrefab: {fileID: 7228988607963151780, guid: c96c2829cc0d8004a8f3a61796387266, type: 3}
+  biomeFishList:
+  - {fileID: 11400000, guid: 3230a9c05fb97d44a95dfde9c7e36405, type: 2}
+  - {fileID: 11400000, guid: ab9f510e86e155d458ca21a6c010dae3, type: 2}
+  - {fileID: 11400000, guid: 5efa1b629e3ceda4b9f836f0318d0c64, type: 2}
+  - {fileID: 11400000, guid: fcdbbe1eb3c32b044b4ae919cc69089b, type: 2}
+  fishSpeciesPool:
+  - {fileID: 11400000, guid: 3230a9c05fb97d44a95dfde9c7e36405, type: 2}
+  - {fileID: 11400000, guid: ab9f510e86e155d458ca21a6c010dae3, type: 2}
+  - {fileID: 11400000, guid: 5efa1b629e3ceda4b9f836f0318d0c64, type: 2}
+  - {fileID: 11400000, guid: fcdbbe1eb3c32b044b4ae919cc69089b, type: 2}
+  shadowSizeMultiplier: 1.4

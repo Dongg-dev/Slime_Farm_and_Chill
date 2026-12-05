@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b604046ef532840a19b7f18c703727, type: 3}
+  m_Name: Tree_Apple
+  m_EditorClassIdentifier: Assembly-CSharp::FruitTreeData
+  treeName: "C\xE2y T\xE1o"
+  minTreeSpacing: 3
+  baseExpPerHour: 1
+  stagePrefabs:
+  - {fileID: 1791071587830379218, guid: a42adfbcaab644940999891331f290fd, type: 3}
+  expPerStage:
+  - 10
+  - 10
+  maxFruits: 3
+  hoursPerFruit: 6
+  fruitVisualPrefab: {fileID: 0}
+  fruitPickupPrefab: {fileID: 4014703321524833632, guid: afa5412fa90160c4bb21e7cae6a406b1, type: 3}
+  canopyHeight: 2.5
+  canopyRadius: 0.95
+  harvestItem: {fileID: 11400000, guid: 79b9e2e9f4fe61f4484bf896a92ac98e, type: 2}
+  baseMutationChance: 0.06
+  possibleMutations:
+  - {fileID: 11400000, guid: c4c0e36e45c6d6946b537968a29fbd23, type: 2}
+  - {fileID: 11400000, guid: 869adec68b9594947a475fe79d4a5efb, type: 2}
+  - {fileID: 11400000, guid: dbd9de67a055ce74db20fbb1e4c13b34, type: 2}
+  hitsToChop: 3
+  woodLogPrefab: {fileID: 5618085170268660396, guid: a90f503a00929de458098debad939645, type: 3}
+  woodDropAmount: 2

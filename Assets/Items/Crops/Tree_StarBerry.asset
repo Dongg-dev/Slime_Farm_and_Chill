@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58b604046ef532840a19b7f18c703727, type: 3}
+  m_Name: Tree_StarBerry
+  m_EditorClassIdentifier: Assembly-CSharp::FruitTreeData
+  treeName: "C\xE2y D\xE2u Tinh T\xFA"
+  minTreeSpacing: 3
+  baseExpPerHour: 2
+  stagePrefabs:
+  - {fileID: 1791071587830379218, guid: a42adfbcaab644940999891331f290fd, type: 3}
+  expPerStage:
+  - 3.5
+  - 3.5
+  maxFruits: 3
+  hoursPerFruit: 2.5
+  fruitVisualPrefab: {fileID: 3271993145882528693, guid: 68377828a7f807d4cbcd9d2b51aa6adf, type: 3}
+  fruitPickupPrefab: {fileID: 4222334643431722897, guid: 1730165d238c3f8478c456e2e5548e53, type: 3}
+  canopyHeight: 2.5
+  canopyRadius: 0.95
+  harvestItem: {fileID: 11400000, guid: c2dbdef18a90bbd4591aaa9cca0fd8fd, type: 2}
+  baseMutationChance: 0.18
+  possibleMutations:
+  - {fileID: 11400000, guid: c4c0e36e45c6d6946b537968a29fbd23, type: 2}
+  - {fileID: 11400000, guid: dbd9de67a055ce74db20fbb1e4c13b34, type: 2}
+  hitsToChop: 3
+  woodLogPrefab: {fileID: 5618085170268660396, guid: a90f503a00929de458098debad939645, type: 3}
+  woodDropAmount: 2

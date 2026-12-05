@@ -1,0 +1,93 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Shader Graphs_Shader_LaAnime
+  m_Shader: {fileID: 4800000, guid: 84aae8ce46749ca47b6577db2ca3a3ad, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: b55e12ddc4483924ba5ad1942c59440b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _leaf:
+        m_Texture: {fileID: 2800000, guid: b55e12ddc4483924ba5ad1942c59440b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaClip: 1
+    - _AnchorHeight: 1
+    - _AnchorMode: 1
+    - _BendPower: 1.2
+    - _CanopySmoothNormal: 0.88
+    - _CelSoftness: 0.2
+    - _CelThreshold: 0.22
+    - _Cutoff: 0.42
+    - _FlutterFreq: 4.6
+    - _FlutterStrength: 0.068
+    - _GustBoost: 0.85
+    - _GustHighlight: 0.14
+    - _GustScale: 0.085
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _RainWetScale: 0.7
+    - _RimStrength: 0.28
+    - _SnowReceiveScale: 0.52
+    - _TipBlend: 0.42
+    - _TranslucencyStrength: 0.36
+    - _UseLumaAsAlpha: 1
+    - _WeatherWindResponse: 1
+    - _WindSpeed: 1.25
+    - _WindStrength: 0.13
+    m_Colors:
+    - _BaseColor: {r: 0.13999954, g: 0.6399999, b: 0.21999955, a: 1}
+    - _RimColor: {r: 0.92, g: 0.98, b: 0.62, a: 1}
+    - _ShadowColor: {r: 0.32, g: 0.62, b: 0.6, a: 1}
+    - _TipColor: {r: 0.46, g: 0.86, b: 0.22, a: 1}
+    - _TranslucencyColor: {r: 0.54, g: 0.92, b: 0.32, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &8292084936335041236
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10

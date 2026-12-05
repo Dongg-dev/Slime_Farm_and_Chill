@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3162947799738092459
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4647599647571500954}
+  - component: {fileID: 6971141786351899754}
+  - component: {fileID: 2457361724876591278}
+  m_Layer: 0
+  m_Name: BeachForageSpawnerPrefab
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4647599647571500954
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3162947799738092459}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!65 &6971141786351899754
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3162947799738092459}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 40, y: 6, z: 18}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2457361724876591278
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3162947799738092459}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030b415661c3aa5458fd1bd38ab14c63, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BeachForageSpawner
+  beachBoundsCollider: {fileID: 6971141786351899754}
+  fallbackAreaSize: {x: 36, y: 6, z: 16}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  maxAllowedWaterDepth: 0.08
+  minSpawnCount: 8
+  maxSpawnCount: 14
+  stormExtraRareMin: 1
+  stormExtraRareMax: 3
+  stormRareWeightMultiplier: 2.4
+  backupRefreshSeconds: 0
+  forageEntries:
+  - item: {fileID: 11400000, guid: a45ed605f0052e74cbbe9c027edbb1d9, type: 2}
+    customPickupPrefab: {fileID: 0}
+    spawnWeight: 38
+    isRare: 0
+    minAmount: 1
+    maxAmount: 1
+  - item: {fileID: 11400000, guid: 0c19ef90015f923499a840ff7082105a, type: 2}
+    customPickupPrefab: {fileID: 0}
+    spawnWeight: 26
+    isRare: 0
+    minAmount: 1
+    maxAmount: 2
+  - item: {fileID: 11400000, guid: bc89b727a9a524c4ca8ac9e3b386c162, type: 2}
+    customPickupPrefab: {fileID: 0}
+    spawnWeight: 18
+    isRare: 1
+    minAmount: 1
+    maxAmount: 1
+  - item: {fileID: 11400000, guid: 0d6f522ee6c919f418d2fad9bcd05774, type: 2}
+    customPickupPrefab: {fileID: 0}
+    spawnWeight: 13
+    isRare: 0
+    minAmount: 1
+    maxAmount: 2
+  - item: {fileID: 11400000, guid: 09ef33d4c7e06a74d8853fad21cc79a8, type: 2}
+    customPickupPrefab: {fileID: 0}
+    spawnWeight: 5
+    isRare: 1
+    minAmount: 1
+    maxAmount: 1
+  defaultPickupPrefab: {fileID: 0}

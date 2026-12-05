@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Mat_AdvancedOceanHorizon
+  m_Shader: {fileID: 4800000, guid: 3210f6ed2a20d7f42a6f4fa61be5c7dc, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _AnimeSparkleStrength: 1.15
+    - _AnimeStylize: 1
+    - _AnimeWebScale: 0.24
+    - _AnimeWebStrength: 0
+    - _CausticsDepthFade: 3.5
+    - _CausticsScale: 0.55
+    - _CausticsSpeed: 0.75
+    - _CausticsStrength: 0
+    - _ClarityBoost: 0
+    - _ContactRingWidth: 0.34
+    - _CrestFoamStrength: 0
+    - _CrestFoamThreshold: 0.16
+    - _DeepDepthRange: 8.5
+    - _DepthDensity: 1
+    - _DepthFadeEnabled: 0
+    - _EdgeSoftness: 0.24
+    - _FoamCutoff: 0.36
+    - _FoamNoiseScale: 1.45
+    - _FoamSoftness: 0.16
+    - _FresnelPower: 4.8
+    - _FresnelStrength: 0.48
+    - _HorizonWaveFadeEnd: 180
+    - _HorizonWaveFadeStart: 60
+    - _MaxDepth: 25
+    - _MicroRippleScale: 1.2
+    - _MicroRippleStrength: 0.02
+    - _MoonBroadIntensity: 0.34
+    - _MoonBroadPower: 28
+    - _MoonFallbackIntensity: 0.25
+    - _MoonSparklePower: 260
+    - _MoonSpecIntensity: 1.85
+    - _ObstacleProbeRadius: 0
+    - _PetitPlanetStyle: 1
+    - _RefractionStrength: 0
+    - _RippleScale: 0.24
+    - _RippleSpeed: 0.4
+    - _RippleStrength: 0.09
+    - _ShadowStrength: 0
+    - _ShallowDepthRange: 2.6
+    - _ShoreFoamDepth: 1.15
+    - _ShoreWaveFreq: 6.5
+    - _ShoreWaveSpeed: 2.1
+    - _SubsurfaceStrength: 0.22
+    - _SunBroadIntensity: 0.3
+    - _SunBroadPower: 28
+    - _SunSparklePower: 300
+    - _SunSpecIntensity: 1.4
+    - _WaterOpacity: 1
+    - _WaveAmplitude: 0.16
+    - _WaveHorizontalScale: 0.22
+    - _WaveSpeed: 0.85
+    - _WaveStrokeStrength: 0
+    m_Colors:
+    - _CausticsColor: {r: 0.84, g: 0.99, b: 1, a: 1}
+    - _DeepColor: {r: 0.14, g: 0.48, b: 0.9, a: 1}
+    - _FoamColor: {r: 0.99, g: 0.995, b: 1, a: 1}
+    - _HorizonReflectTint: {r: 0.72, g: 0.92, b: 1, a: 1}
+    - _MidColor: {r: 0.14, g: 0.48, b: 0.9, a: 1}
+    - _MoonFallbackColor: {r: 0.8, g: 0.88, b: 1, a: 1}
+    - _MoonFallbackDir: {r: 0.12, g: 0.42, b: -0.9, a: 0}
+    - _NightReflectTint: {r: 0.12, g: 0.18, b: 0.44, a: 1}
+    - _ShallowColor: {r: 0.14, g: 0.48, b: 0.9, a: 1}
+    - _SubsurfaceColor: {r: 0.28, g: 0.78, b: 0.96, a: 1}
+    - _WaveA: {r: 0.1, g: 0.995, b: 0.105, a: 16}
+    - _WaveB: {r: -0.36, g: 0.93, b: 0.075, a: 10.5}
+    - _WaveC: {r: 0.58, g: 0.81, b: 0.052, a: 6.4}
+    - _WaveD: {r: -0.68, g: 0.73, b: 0.036, a: 4.2}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

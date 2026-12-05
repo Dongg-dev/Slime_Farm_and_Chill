@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_StarBerry
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "D\xE2u Tinh T\xFA"
+  icon: {fileID: 0}
+  toolType: 0
+  isStackable: 1
+  description: 
+  equipmentSlot: 0
+  isConsumable: 1
+  axeDamage: 1
+  pickupPrefab: {fileID: 4222334643431722897, guid: 1730165d238c3f8478c456e2e5548e53, type: 3}
+  cropData: {fileID: 0}
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 70
+  sellPrice: 45
+  healAmount: 16
+  staminaRestoreAmount: 22
+  baseNutrition: 22
+  baseHealAmount: 16
+  baseSellValue: 45

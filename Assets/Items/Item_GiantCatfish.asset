@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_GiantCatfish
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "C\xE1 Tr\xEA Kh\u1ED5ng L\u1ED3"
+  icon: {fileID: 0}
+  toolType: 15
+  isStackable: 1
+  description: "Qu\xE1i v\u1EADt \u0111\xE1y s\xF4ng c\u1EF1c kh\u1ECFe, v\xF9ng v\u1EABy d\u1EEF d\u1ED9i khi\u1EBFn d\xE2y c\xE2u c\u0103ng t\u1ED9t \u0111\u1ED9."
+  equipmentSlot: 0
+  isConsumable: 1
+  axeDamage: 1
+  miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  attackDamage: 0
+  attackRange: 2.2
+  attackCooldown: 0.45
+  attackKnockback: 6
+  pickupPrefab: {fileID: 0}
+  cropData: {fileID: 0}
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 0
+  sellPrice: 135
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 3.5
+  maxWeight: 12
+  fightStrength: 28
+  staminaDuration: 22
+  rarityWeight: 14
+  healAmount: 32
+  staminaRestoreAmount: 48
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 0

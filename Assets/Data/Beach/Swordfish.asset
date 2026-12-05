@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Swordfish
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "C\xE1 Ki\u1EBFm Huy\u1EC1n Tho\u1EA1i"
+  icon: {fileID: 6880322296685089696, guid: 73214994c1c2fc24595b8170f84e663b, type: 3}
+  toolType: 15
+  isStackable: 1
+  description: "Th\u1EE7y qu\xE1i v\xF9ng bi\u1EC3n s\xE2u v\xF9ng v\u1EABy c\u1EF1c g\u1EAFt, ph\u1EA7n th\u01B0\u1EDFng c\u1EF1c gi\xE1 tr\u1ECB."
+  equipmentSlot: 0
+  isConsumable: 1
+  axeDamage: 1
+  miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  attackDamage: 0
+  attackRange: 2.2
+  attackCooldown: 0.45
+  attackKnockback: 6
+  pickupPrefab: {fileID: 0}
+  cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 1240
+  sellPrice: 620
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 15
+  maxWeight: 45
+  fightStrength: 44
+  staminaDuration: 34
+  rarityWeight: 5
+  healAmount: 80
+  staminaRestoreAmount: 120
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 0

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_IronSword
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "Ki\u1EBFm S\u1EAFt"
+  icon: {fileID: 0}
+  toolType: 9
+  isStackable: 0
+  description: "IronSword - Ki\u1EBFm r\xE8n b\u1EB1ng s\u1EAFt b\xE9n, s\xE1t th\u01B0\u01A1ng v\xE0 t\u1EA7m \u0111\xE1nh v\u01B0\u1EE3t tr\u1ED9i Ki\u1EBFm G\u1ED7."
+  equipmentSlot: 0
+  isConsumable: 0
+  axeDamage: 1
+  miningPower: 1
+  attackDamage: 30
+  attackRange: 2.6
+  attackCooldown: 0.35
+  attackKnockback: 7.5
+  pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
+  cropData: {fileID: 0}
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 220
+  sellPrice: 110
+  healAmount: 0
+  staminaRestoreAmount: 0
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 110

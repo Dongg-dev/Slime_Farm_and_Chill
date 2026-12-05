@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1cc171e07471b73419d7a2dd8bd5c32a, type: 3}
+  m_Name: Item_CrystalMelonSeed
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: "H\u1EA1t D\u01B0a Pha L\xEA"
+  icon: {fileID: 0}
+  toolType: 2
+  isStackable: 1
+  description: "Tr\u1ED3ng tr\xEAn SoilPlot: ch\xEDn nhanh, t\xE1i thu ho\u1EA1ch v\xE0 x1.5 t\u1EC9 l\u1EC7 \u0111\u1ED9t bi\u1EBFn."
+  equipmentSlot: 0
+  isConsumable: 0
+  cropData: {fileID: 11400000, guid: f7bf3b37fc0de354f83201bbafd61622, type: 2}
+  fruitTreeData: {fileID: 0}
+  cropPrefab: {fileID: 0}
+  fertilizerType: 0
+  fertilizerExpMultiplier: 1.5
+  instantExpAmount: 24
+  fertilizerDurationHours: 48
+  buyPrice: 30
+  sellPrice: 15
+  baseNutrition: 0
+  baseHealAmount: 0
+  baseSellValue: 0
