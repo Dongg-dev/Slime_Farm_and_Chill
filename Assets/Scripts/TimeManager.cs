@@ -32,6 +32,12 @@ public class TimeManager : MonoBehaviour
     [Header("Sự kiện Game")]
     public UnityEvent OnNewDay;
 
+    /// <summary>
+    /// Hook cho phép hệ thống khác (VD: PlayerLifecycleManager / DaySummaryUI) chặn trước khi màn hình sáng trở lại sau khi ngủ.
+    /// Nhận vào callback continueWakeUp để gọi khi người chơi bấm Tiếp tục. Trả về true nếu đã tiếp quản.
+    /// </summary>
+    public System.Func<System.Action, bool> OnBeforeWakeUpFadeIn;
+
     public bool IsSleeping { get; private set; } = false;
 
     private float accumulatedGrowthHours = 0f;
@@ -140,12 +146,32 @@ public class TimeManager : MonoBehaviour
         AdvanceToNewDay();
         UpdateVisuals();
 
-        yield return new WaitForSeconds(0.4f);
+        // Cho phép hiển thị Bảng Tổng Kết Cuối Ngày khi màn hình đang tối
+        if (OnBeforeWakeUpFadeIn != null)
+        {
+            bool summaryDone = false;
+            bool intercepted = OnBeforeWakeUpFadeIn.Invoke(() => summaryDone = true);
+            if (intercepted)
+            {
+                while (!summaryDone)
+                    yield return null;
+            }
+        }
+
+        yield return new WaitForSeconds(0.35f);
 
         // 4. Màn hình sáng dần trở lại
         yield return StartCoroutine(FadeScreen(1f, 0f, 0.7f));
 
         IsSleeping = false;
+    }
+
+    public void RestoreStateFromSave(int day, float hour)
+    {
+        currentDay = Mathf.Max(1, day);
+        currentTimeOfDay = Mathf.Clamp(hour, 0f, 23.99f);
+        accumulatedGrowthHours = 0f;
+        UpdateVisuals();
     }
 
     private void GrowAllCropsByHours(float hours)

@@ -6,10 +6,16 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/MainMenu.unity
+    guid: 9d3bb799009dc4b49b891749d86388bc
+  - enabled: 1
+    path: Assets/Scenes/ProceduralIsland.unity
+    guid: e42792c5d4a12a84591bbe6af9656410
   - enabled: 1
     path: Assets/Scenes/CropMutationTestMap.unity
-    guid: 65df22e7016d93849b7b777cd8083035
+    guid: b279d01915961c54bb63c014b65a50aa
+  - enabled: 1
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

@@ -103,6 +103,7 @@ public class BlacksmithAnvil : MonoBehaviour
     public bool IsAnvilCameraActive { get; private set; } = false;
     public bool CanAcceptBlank => CurrentState == AnvilState.Idle;
 
+    public static event Action<ItemData, ForgedEquipmentInstance> OnAnyEquipmentForged;
     public event Action OnAnvilStateChanged;
     public event Action<string, Color, bool> OnStrikeResult;
     public event Action<ItemData, ForgedEquipmentInstance> OnEquipmentForged;
@@ -715,6 +716,7 @@ public class BlacksmithAnvil : MonoBehaviour
 
         OnAnvilStateChanged?.Invoke();
         OnEquipmentForged?.Invoke(baseItem, forged);
+        OnAnyEquipmentForged?.Invoke(baseItem, forged);
         return true;
     }
 

@@ -613,4 +613,39 @@ public class FruitTree : MonoBehaviour
             hangingFruits.Add(fruitObj);
         }
     }
+
+    public void RestoreFromSave(
+        FruitTreeData treeData,
+        int stage,
+        float exp,
+        float fruitTimer,
+        List<FruitSlotState> savedSlots)
+    {
+        data = treeData;
+        if (data == null) return;
+
+        currentStage = Mathf.Clamp(stage, 0, data.MaxStage);
+        currentExp = Mathf.Max(0f, exp);
+        fruitTimerHours = Mathf.Max(0f, fruitTimer);
+
+        EnsureFruitSlotCapacity();
+        for (int i = 0; i < fruitSlots.Count; i++)
+        {
+            fruitSlots[i].Clear();
+            if (savedSlots != null && i < savedSlots.Count && savedSlots[i] != null && savedSlots[i].hasFruit)
+            {
+                fruitSlots[i].hasFruit = true;
+                fruitSlots[i].mutationData = savedSlots[i].mutationData;
+                fruitSlots[i].mutationInstance = savedSlots[i].mutationInstance;
+                if (fruitSlots[i].mutationInstance != null && fruitSlots[i].mutationInstance.IsValid)
+                {
+                    fruitSlots[i].mutationInstance.sourceData = fruitSlots[i].mutationData;
+                    fruitSlots[i].mutationInstance.EnsureQualityEvaluated();
+                }
+            }
+        }
+
+        SyncFruitCountFromSlots();
+        UpdateTreeVisual();
+    }
 }

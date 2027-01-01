@@ -82,6 +82,7 @@ public class ThirdPersonMovement : MonoBehaviour
             velocity.y = -2f;
 
         bool movementBlocked = IsMovementLocked
+            || GameStateManager.MovementBlocked
             || (CraftingUIController.Instance != null && CraftingUIController.Instance.IsOpen)
             || (ChestUIController.Instance != null && ChestUIController.Instance.IsOpen);
 

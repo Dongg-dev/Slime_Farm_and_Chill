@@ -125,6 +125,7 @@ public class HotbarManager : MonoBehaviour
     public event System.Action OnInventoryChanged;
     public event System.Action<int> OnSlotClicked;
     public event System.Action<ItemData, int, MutationInstance> OnItemAdded;
+    public event System.Action<ItemData, int, MutationInstance, ForgedEquipmentInstance, CaughtFishInstance> OnItemAddedDetailed;
 
     public InventorySlot CurrentSlot
     {
@@ -228,6 +229,7 @@ public class HotbarManager : MonoBehaviour
             }
         }
 
+        if (GameStateManager.GameplayBlocked) return;
         if (IsInventoryOpen) return;
         if (inventoryController != null && inventoryController.IsOpen) return;
         if (ShopUIController.Instance != null && ShopUIController.Instance.IsOpen) return;
@@ -633,6 +635,7 @@ public class HotbarManager : MonoBehaviour
                     slots[i].amount += amount;
                     RefreshAllUI();
                     OnItemAdded?.Invoke(itemToAdd, amount, incomingMutation);
+                    OnItemAddedDetailed?.Invoke(itemToAdd, amount, incomingMutation, incomingForged, incomingFish);
                     return true;
                 }
             }
@@ -648,6 +651,7 @@ public class HotbarManager : MonoBehaviour
                     slots[i].caughtFish = incomingFish;
                     RefreshAllUI();
                     OnItemAdded?.Invoke(itemToAdd, amount, incomingMutation);
+                    OnItemAddedDetailed?.Invoke(itemToAdd, amount, incomingMutation, incomingForged, incomingFish);
                     return true;
                 }
             }
@@ -678,6 +682,7 @@ public class HotbarManager : MonoBehaviour
 
         RefreshAllUI();
         OnItemAdded?.Invoke(itemToAdd, amount, incomingMutation);
+        OnItemAddedDetailed?.Invoke(itemToAdd, amount, incomingMutation, incomingForged, incomingFish);
         return true;
     }
 

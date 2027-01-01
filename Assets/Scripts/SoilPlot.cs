@@ -17,6 +17,8 @@ public class ActiveFertilizer
 public class SoilPlot : MonoBehaviour
 {
     public static readonly List<SoilPlot> ActivePlots = new List<SoilPlot>();
+    public static event System.Action<CropData> OnAnyCropPlanted;
+    public static event System.Action<CropData, MutationInstance, int> OnAnyCropHarvested;
 
     // Mực nước chung của bản đồ (do PlayerFarming gán lúc Start)
     public static LayerMask GlobalWaterLayer;
@@ -354,6 +356,8 @@ public class SoilPlot : MonoBehaviour
 
         UpdateCropVisual();
         UpdateBlockingCollider();
+        OnAnyCropPlanted?.Invoke(data);
+        AudioManager.Play(SoundId.PlantSeed, 0.7f, 0.06f);
 
         if (currentMutationInstance != null && currentMutationInstance.IsValid)
             Debug.Log($"Đã trồng: {data.cropName} -> {currentMutationInstance.GetMutationSummary()}");
@@ -536,7 +540,7 @@ public class SoilPlot : MonoBehaviour
 
     private float GetTotalMutationChanceBonus()
     {
-        float bonus = 0f;
+        float bonus = SkillProgressionManager.GetFarmingMutationBonus() + FestivalManager.GetFestivalMutationBonus();
         for (int i = 0; i < activeFertilizers.Count; i++)
             bonus += Mathf.Max(0f, activeFertilizers[i].mutationChanceBonus);
         return bonus;
@@ -720,6 +724,9 @@ public class SoilPlot : MonoBehaviour
             {
                 Debug.Log($"Thu hoạch thành công: +{amount} {currentCropData.harvestItem.itemName}");
             }
+
+            OnAnyCropHarvested?.Invoke(currentCropData, itemMutationToAdd, amount);
+            AudioManager.Play(itemMutationToAdd != null ? SoundId.MutationSparkle : SoundId.HarvestPop, 0.75f, 0.05f);
         }
 
         if (currentCropData.IsMultiHarvestEnabled)
@@ -1006,6 +1013,72 @@ public class SoilPlot : MonoBehaviour
         {
             blockingCollider.enabled = false;
         }
+    }
+
+    public void RestoreFromSave(
+        bool watered,
+        float waterHours,
+        bool trellis,
+        GameObject trellisPrefab,
+        CropData crop,
+        ItemData seedItem,
+        int stage,
+        float exp,
+        bool regrowing,
+        List<ActiveFertilizer> fertilizers,
+        CropMutationData mutationData,
+        MutationInstance mutationInst)
+    {
+        ClearPlot();
+        RefreshFloodState();
+
+        if (trellis && !hasTrellis)
+            BuildTrellis(trellisPrefab);
+
+        isWatered = watered || isFlooded;
+        waterRemainingHours = isWatered ? Mathf.Max(0f, waterHours) : 0f;
+        UpdateSoilVisual(isWatered);
+
+        if (fertilizers != null)
+        {
+            for (int i = 0; i < fertilizers.Count; i++)
+            {
+                ActiveFertilizer f = fertilizers[i];
+                if (f == null || f.type == FertilizerType.None) continue;
+                ActiveFertilizer copy = new ActiveFertilizer
+                {
+                    type = f.type,
+                    expMultiplier = f.expMultiplier,
+                    mutationChanceBonus = f.mutationChanceBonus,
+                    hasDuration = f.hasDuration,
+                    remainingHours = f.remainingHours,
+                    visualObj = CreateFertilizerVisual(f.type)
+                };
+                activeFertilizers.Add(copy);
+            }
+        }
+
+        if (crop != null)
+        {
+            currentCropData = crop;
+            sourceSeedItem = seedItem;
+            plotRequiresTrellis = crop.requiresTrellis || (seedItem != null && seedItem.requiresTrellis);
+            isPlanted = true;
+            currentStage = Mathf.Clamp(stage, 0, crop.MaxStage);
+            currentExp = Mathf.Max(0f, exp);
+            isRegrowing = regrowing;
+            currentMutation = mutationData;
+            currentMutationInstance = mutationInst;
+            if (currentMutationInstance != null && currentMutationInstance.IsValid)
+            {
+                currentMutationInstance.sourceData = mutationData;
+                currentMutationInstance.EnsureQualityEvaluated();
+            }
+
+            UpdateCropVisual();
+        }
+
+        UpdateBlockingCollider();
     }
     #endregion
 }

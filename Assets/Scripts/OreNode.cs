@@ -1,6 +1,17 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using Random = UnityEngine.Random;
+
+[Serializable]
+public class OreWeightedDrop
+{
+    public ItemData itemData;
+    [Min(0.01f)] public float weight = 1f;
+    [Min(1)] public int minMiningPower = 1;
+    public bool isRare = false;
+}
 
 public class OreNode : MonoBehaviour
 {
@@ -16,13 +27,16 @@ public class OreNode : MonoBehaviour
     [Min(1)]
     public int defaultHitDamage = 1;
 
-    [Header("Quặng rơi khi vỡ")]
+    [Header("Quặng rơi khi vỡ (hoặc theo từng nhát kiểu Petit Planet)")]
     public ItemData oreItemData;
     public GameObject orePickupPrefab;
     [Min(1)]
     public int minDropAmount = 2;
     [Min(1)]
     public int maxDropAmount = 4;
+    [Tooltip("Bật kiểu Petit Planet: mỗi nhát đập rơi ngay 1 viên quặng theo bảng tỉ lệ + vỡ hoàn toàn rơi thưởng thêm!")]
+    public bool dropOnEachHit = false;
+    public List<OreWeightedDrop> weightedDropTable = new List<OreWeightedDrop>();
 
     [Header("Hiệu ứng đập & Tái sinh")]
     public GameObject hitSparkVFX;
@@ -49,6 +63,7 @@ public class OreNode : MonoBehaviour
     private bool baseCaptured = false;
     private bool hpInitialized = false;
     private bool pendingDoubleDrop = false;
+    private int lastMiningPower = 1;
     private Coroutine shakeCoroutine;
     private Coroutine respawnCoroutine;
     private static readonly Dictionary<Color32, Material> cachedSparkMats = new Dictionary<Color32, Material>();
@@ -131,12 +146,22 @@ public class OreNode : MonoBehaviour
             Debug.LogWarning(msg);
             PlayerStats stats = PlayerStats.Instance != null ? PlayerStats.Instance : FindAnyObjectByType<PlayerStats>();
             stats?.NotifyWarning(msg);
+            AudioManager.Play(SoundId.ErrorWarning, 0.7f, 0.03f);
             return;
         }
+
+        lastMiningPower = Mathf.Max(1, miningPower);
+        AudioManager.Play(SoundId.HitImpact, 0.72f, 0.08f);
 
         int finalDmg = damage > 0 ? damage : defaultHitDamage;
         currentHP = Mathf.Max(0, currentHP - Mathf.Max(1, finalDmg));
         Debug.Log($"Đập {gameObject.name}: còn {currentHP}/{maxHP} HP.");
+
+        // Kiểu Petit Planet / Animal Crossing: mỗi nhát gõ vào tảng đá bật ra ngay 1 khoáng sản theo tỉ lệ!
+        if (dropOnEachHit && currentHP > 0)
+        {
+            SpawnOreDrops(playerPos, overrideCount: 1, grantSkillExp: 4f);
+        }
 
         if (currentHP <= 0)
             Deplete(playerPos);
@@ -264,31 +289,57 @@ public class OreNode : MonoBehaviour
         Debug.Log($"Mỏ quặng '{gameObject.name}' đã mọc lại!");
     }
 
-    private void SpawnOreDrops(Vector3 playerPos)
+    private void SpawnOreDrops(Vector3 playerPos, int overrideCount = -1, float grantSkillExp = 12f)
     {
-        if (oreItemData == null)
+        bool useWeighted = weightedDropTable != null && weightedDropTable.Count > 0;
+        if (!useWeighted && oreItemData == null)
         {
             Debug.LogWarning($"OreNode '{gameObject.name}' chưa gán oreItemData!");
             return;
         }
 
         HotbarManager hotbar = FindAnyObjectByType<HotbarManager>();
-        GameObject prefabToUse = orePickupPrefab != null
-            ? orePickupPrefab
-            : (oreItemData.pickupPrefab != null ? oreItemData.pickupPrefab : (hotbar != null ? hotbar.pickupPrefab : null));
 
-        int minAmt = Mathf.Min(Mathf.Max(1, minDropAmount), Mathf.Max(1, maxDropAmount));
-        int maxAmt = Mathf.Max(Mathf.Max(1, minDropAmount), Mathf.Max(1, maxDropAmount));
-        int count = Random.Range(minAmt, maxAmt + 1) * (pendingDoubleDrop ? 2 : 1);
-        pendingDoubleDrop = false;
+        int count;
+        if (overrideCount > 0)
+        {
+            count = overrideCount;
+        }
+        else
+        {
+            int minAmt = Mathf.Min(Mathf.Max(1, minDropAmount), Mathf.Max(1, maxDropAmount));
+            int maxAmt = Mathf.Max(Mathf.Max(1, minDropAmount), Mathf.Max(1, maxDropAmount));
+            count = UnityEngine.Random.Range(minAmt, maxAmt + 1) * (pendingDoubleDrop ? 2 : 1);
+            pendingDoubleDrop = false;
+
+            // Kỹ năng Thu Lượm cao có tỉ lệ thưởng thêm 1 khoáng sản!
+            if (SkillProgressionManager.Instance != null)
+            {
+                float bonusChance = SkillProgressionManager.Instance.GetLevel(SkillType.Foraging) * 0.04f;
+                if (Random.value < bonusChance)
+                    count++;
+            }
+        }
 
         Vector3 awayDir = transform.position - playerPos;
         awayDir.y = 0f;
         if (awayDir.sqrMagnitude < 0.001f) awayDir = Vector3.forward;
         awayDir.Normalize();
 
+        bool droppedAnyRare = false;
+
         for (int i = 0; i < count; i++)
         {
+            bool isRare = false;
+            ItemData chosenItem = useWeighted ? RollWeightedItem(out isRare) : oreItemData;
+            if (chosenItem == null) chosenItem = oreItemData;
+            if (chosenItem == null) continue;
+            if (isRare) droppedAnyRare = true;
+
+            GameObject prefabToUse = orePickupPrefab != null
+                ? orePickupPrefab
+                : (chosenItem.pickupPrefab != null ? chosenItem.pickupPrefab : (hotbar != null ? hotbar.pickupPrefab : null));
+
             float angle = (360f / Mathf.Max(1, count)) * i + Random.Range(-25f, 25f);
             Vector3 dir = Quaternion.Euler(0f, angle, 0f) * awayDir;
             Vector3 dropPos = transform.position + dir * 0.45f + Vector3.up * 0.65f;
@@ -308,8 +359,54 @@ public class OreNode : MonoBehaviour
 
             PickupItem pickup = dropObj.GetComponent<PickupItem>() ?? dropObj.AddComponent<PickupItem>();
             Vector3 popImpulse = dir * Random.Range(1.8f, 2.8f) + Vector3.up * Random.Range(2.2f, 3.2f);
-            pickup.InitializeDropped(oreItemData, 1, null, popImpulse, 0.25f);
+            pickup.InitializeDropped(chosenItem, 1, null, popImpulse, 0.25f);
         }
+
+        if (SkillProgressionManager.Instance != null && grantSkillExp > 0f)
+            SkillProgressionManager.Instance.AddExp(SkillType.Foraging, grantSkillExp);
+
+        if (droppedAnyRare)
+            AudioManager.Play(SoundId.MutationSparkle, 0.72f, 0.05f);
+        else if (overrideCount <= 0)
+            AudioManager.Play(SoundId.HarvestPop, 0.7f, 0.05f);
+    }
+
+    private ItemData RollWeightedItem(out bool isRare)
+    {
+        isRare = false;
+        int forageLv = SkillProgressionManager.Instance != null
+            ? SkillProgressionManager.Instance.GetLevel(SkillType.Foraging)
+            : 1;
+        // Cuốc xịn & cấp Thu Lượm cao tăng tỉ lệ rơi quặng hiếm giống Petit Planet!
+        float rareBoost = 1f + Mathf.Max(0, lastMiningPower - 1) * 0.35f + Mathf.Max(0, forageLv - 1) * 0.08f;
+
+        float totalW = 0f;
+        for (int i = 0; i < weightedDropTable.Count; i++)
+        {
+            OreWeightedDrop entry = weightedDropTable[i];
+            if (entry == null || entry.itemData == null) continue;
+            if (lastMiningPower < entry.minMiningPower) continue;
+            totalW += entry.weight * (entry.isRare ? rareBoost : 1f);
+        }
+
+        if (totalW <= 0f) return oreItemData;
+
+        float roll = UnityEngine.Random.Range(0f, totalW);
+        float acc = 0f;
+        for (int i = 0; i < weightedDropTable.Count; i++)
+        {
+            OreWeightedDrop entry = weightedDropTable[i];
+            if (entry == null || entry.itemData == null) continue;
+            if (lastMiningPower < entry.minMiningPower) continue;
+            acc += entry.weight * (entry.isRare ? rareBoost : 1f);
+            if (roll <= acc)
+            {
+                isRare = entry.isRare;
+                return entry.itemData;
+            }
+        }
+
+        return oreItemData;
     }
 
     private void SpawnHitSparks(Vector3 playerPos)

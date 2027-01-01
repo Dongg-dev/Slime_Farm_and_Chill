@@ -276,7 +276,12 @@ public class ForgedEquipmentInstance
             sb.AppendLine($"Sát thương thực tế: {dmg:0.#}");
         int toolPow = GetEffectiveToolPower();
         if (toolPow > 0)
+        {
             sb.AppendLine($"Lực công cụ: {toolPow}");
+            int areaTier = SkillProgressionManager.GetForgedToolAreaTier(this);
+            if (areaTier >= 2)
+                sb.AppendLine($"Phạm vi Cuốc/Tưới: {SkillProgressionManager.FormatAreaTierLabel(areaTier)}");
+        }
         sb.AppendLine($"Tốc đánh: {GetEffectiveAttackSpeed():0.##}x | Cường hóa: +{enhanceLevel}/{safeEnhanceLimit}");
         if (successRateBonus > 0f)
             sb.AppendLine($"Tỉ lệ thành công cộng thêm: +{Mathf.RoundToInt(successRateBonus * 100f)}%");

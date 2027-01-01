@@ -95,9 +95,10 @@ public class CameraFollow : MonoBehaviour
     {
         if (target == null || IsExternalOverride) return;
 
-        if (!IsCameraPaused)
+        bool cameraPaused = IsCameraPaused || GameStateManager.CameraPaused;
+        if (!cameraPaused)
         {
-            if (Input.GetKeyDown(KeyCode.Escape))
+            if (Input.GetKeyDown(KeyCode.Escape) && !GameStateManager.HasPauseController)
             {
                 Cursor.lockState = CursorLockMode.None;
                 Cursor.visible = true;

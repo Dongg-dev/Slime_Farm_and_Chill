@@ -41,6 +41,7 @@ public class EnemyHealth : MonoBehaviour
 
     public bool IsDead { get; private set; } = false;
 
+    public static event Action<EnemyHealth> OnAnyEnemyDied;
     public event Action<float, float> OnHealthChanged;
     public event Action<Transform> OnDamaged;
     public event Action OnDied;
@@ -236,6 +237,7 @@ public class EnemyHealth : MonoBehaviour
         HitFlashHelper.SetColors(flashMaterials, false, hitFlashColor);
 
         OnDied?.Invoke();
+        OnAnyEnemyDied?.Invoke(this);
         SpawnLootDrops();
 
         Debug.Log($"{gameObject.name} đã bị tiêu diệt!");

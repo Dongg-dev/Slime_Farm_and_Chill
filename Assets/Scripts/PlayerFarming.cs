@@ -288,30 +288,10 @@ public class PlayerFarming : MonoBehaviour
         switch (hotbar.CurrentTool)
         {
             case ToolType.Hoe:
-                if (plot == null)
+                if (TillAreaAt(spawnPos, groundNormal))
                 {
-                    if (Vector3.Angle(Vector3.up, groundNormal) > 30f)
-                    {
-                        Debug.Log("Địa hình quá dốc, hãy dùng Xẻng san phẳng trước!");
-                        break;
-                    }
-                    if (SoilPlot.TryGetWaterDepthAt(spawnPos, out float waterDepth) && waterDepth > maxFloodDepth)
-                    {
-                        Debug.Log("Nước quá sâu, không thể cuốc ruộng ở đây!");
-                        break;
-                    }
-                    if (!TryConsumeToolStamina())
-                    {
-                        LastActionFrame = Time.frameCount;
-                        break;
-                    }
-
-                    Quaternion slopeRotation = Quaternion.FromToRotation(Vector3.up, groundNormal);
-                    // Hạ nhẹ xuống theo hướng pháp tuyến để đế cắm chặt vào đất (chỉ lộ phần mặt trên)
-                    Vector3 buriedPos = spawnPos - groundNormal * 0.12f;
-                    Instantiate(soilPlotPrefab, buriedPos, slopeRotation);
                     LastActionFrame = Time.frameCount;
-                    Debug.Log("Đã cuốc đất!");
+                    AudioManager.Play(SoundId.HoeTill, 0.75f, 0.07f);
                 }
                 break;
 
@@ -355,16 +335,10 @@ public class PlayerFarming : MonoBehaviour
                 break;
 
             case ToolType.WateringCan:
-                if (plot != null && !plot.isWatered && !plot.isFlooded)
+                if (WaterAreaAt(spawnPos))
                 {
-                    if (!TryConsumeToolStamina())
-                    {
-                        LastActionFrame = Time.frameCount;
-                        break;
-                    }
-
-                    plot.Water();
                     LastActionFrame = Time.frameCount;
+                    AudioManager.Play(SoundId.WaterSplash, 0.75f, 0.07f);
                 }
                 break;
 
@@ -969,20 +943,28 @@ public class PlayerFarming : MonoBehaviour
         return playerStats;
     }
 
+    private float GetEffectiveToolStaminaCost()
+    {
+        ForgedEquipmentInstance forged = hotbar != null ? hotbar.CurrentForgedData : null;
+        return Mathf.Max(0f, toolStaminaCost * SkillProgressionManager.GetToolStaminaMultiplier(forged));
+    }
+
     private bool HasEnoughToolStamina()
     {
-        if (toolStaminaCost <= 0f) return true;
+        float cost = GetEffectiveToolStaminaCost();
+        if (cost <= 0f) return true;
         PlayerStats stats = ResolvePlayerStats();
-        return stats == null || stats.HasEnoughStamina(toolStaminaCost);
+        return stats == null || stats.HasEnoughStamina(cost);
     }
 
     private bool TryConsumeToolStamina()
     {
-        if (toolStaminaCost <= 0f) return true;
+        float cost = GetEffectiveToolStaminaCost();
+        if (cost <= 0f) return true;
         PlayerStats stats = ResolvePlayerStats();
         if (stats == null) return true;
 
-        if (!stats.UseStamina(toolStaminaCost))
+        if (!stats.UseStamina(cost))
         {
             ShowLowStaminaWarning();
             return false;
@@ -992,8 +974,119 @@ public class PlayerFarming : MonoBehaviour
 
     private void ShowLowStaminaWarning()
     {
-        string msg = $"Không đủ Thể lực (cần {toolStaminaCost:0.#} Stamina)!";
+        string msg = $"Không đủ Thể lực (cần {GetEffectiveToolStaminaCost():0.#} Stamina)!";
         Debug.LogWarning(msg);
         ResolvePlayerStats()?.NotifyWarning(msg);
+    }
+
+    private System.Collections.Generic.List<Vector3> GetUpgradeOffsets(int toolLevel)
+    {
+        var list = new System.Collections.Generic.List<Vector3> { Vector3.zero };
+        if (toolLevel <= 1) return list;
+
+        // Xác định trục ngang theo hướng nhìn nhân vật (snap về trục X hoặc Z của lưới)
+        Vector3 fwd = transform.forward;
+        Vector3 rightAxis = Mathf.Abs(fwd.x) > Mathf.Abs(fwd.z) ? Vector3.forward : Vector3.right;
+        Vector3 fwdAxis = Mathf.Abs(fwd.x) > Mathf.Abs(fwd.z) ? Vector3.right : Vector3.forward;
+
+        if (toolLevel == 2)
+        {
+            list.Add(rightAxis * gridSize);
+            list.Add(-rightAxis * gridSize);
+        }
+        else
+        {
+            for (int x = -1; x <= 1; x++)
+            {
+                for (int z = -1; z <= 1; z++)
+                {
+                    if (x == 0 && z == 0) continue;
+                    list.Add(rightAxis * (x * gridSize) + fwdAxis * (z * gridSize));
+                }
+            }
+        }
+        return list;
+    }
+
+    private bool TillAreaAt(Vector3 centerPos, Vector3 centerNormal)
+    {
+        ForgedEquipmentInstance forged = hotbar != null ? hotbar.CurrentForgedData : null;
+        int hoeTier = SkillProgressionManager.GetHybridToolAreaTier(forged);
+        var offsets = GetUpgradeOffsets(hoeTier);
+        int tilledCount = 0;
+        bool staminaSpent = false;
+
+        for (int i = 0; i < offsets.Count; i++)
+        {
+            Vector3 probe = centerPos + offsets[i];
+            Vector3 tilePos = probe;
+            Vector3 normal = centerNormal;
+
+            if (i > 0)
+            {
+                if (Physics.Raycast(probe + Vector3.up * 4f, Vector3.down, out RaycastHit hit, 10f, groundLayer))
+                {
+                    tilePos = hit.point;
+                    normal = hit.normal;
+                }
+                else continue;
+            }
+
+            if (GetSoilPlotAt(tilePos) != null) continue;
+            if (Vector3.Angle(Vector3.up, normal) > 30f) continue;
+            if (SoilPlot.TryGetWaterDepthAt(tilePos, out float waterDepth) && waterDepth > maxFloodDepth) continue;
+
+            if (!staminaSpent)
+            {
+                if (!TryConsumeToolStamina())
+                    return false;
+                staminaSpent = true;
+            }
+
+            Quaternion slopeRotation = Quaternion.FromToRotation(Vector3.up, normal);
+            Vector3 buriedPos = tilePos - normal * 0.12f;
+            Instantiate(soilPlotPrefab, buriedPos, slopeRotation);
+            tilledCount++;
+        }
+
+        if (tilledCount > 0)
+        {
+            if (SkillProgressionManager.Instance != null)
+                SkillProgressionManager.Instance.AddExp(SkillType.Farming, 4f + (tilledCount - 1) * 1.5f);
+            Debug.Log(tilledCount == 1
+                ? "Đã cuốc đất!"
+                : $"Đã cuốc diện rộng {tilledCount} ô đất (Phạm vi {SkillProgressionManager.FormatAreaTierLabel(hoeTier)})!");
+        }
+        return tilledCount > 0;
+    }
+
+    private bool WaterAreaAt(Vector3 centerPos)
+    {
+        ForgedEquipmentInstance forged = hotbar != null ? hotbar.CurrentForgedData : null;
+        int canTier = SkillProgressionManager.GetHybridToolAreaTier(forged);
+        var offsets = GetUpgradeOffsets(canTier);
+        int wateredCount = 0;
+        bool staminaSpent = false;
+
+        for (int i = 0; i < offsets.Count; i++)
+        {
+            SoilPlot target = GetSoilPlotAt(centerPos + offsets[i]);
+            if (target == null || target.isWatered || target.isFlooded) continue;
+
+            if (!staminaSpent)
+            {
+                if (!TryConsumeToolStamina())
+                    return false;
+                staminaSpent = true;
+            }
+
+            target.Water();
+            wateredCount++;
+        }
+
+        if (wateredCount > 0 && SkillProgressionManager.Instance != null)
+            SkillProgressionManager.Instance.AddExp(SkillType.Farming, 3f + (wateredCount - 1) * 1.2f);
+
+        return wateredCount > 0;
     }
 }

@@ -36,6 +36,7 @@ public class PlayerStats : MonoBehaviour
     public event Action<float, float> OnStaminaChanged;
     public event Action<string> OnWarningTriggered;
     public event Action<float> OnDamageTaken;
+    public event Action OnPlayerFainted;
 
     private readonly List<HitFlashMaterialEntry> flashMaterials = new List<HitFlashMaterialEntry>();
     private readonly List<Material> ownedRuntimeMaterials = new List<Material>();
@@ -149,6 +150,9 @@ public class PlayerStats : MonoBehaviour
             cameraFollow = FindAnyObjectByType<CameraFollow>();
         if (cameraFollow != null)
             cameraFollow.ShakeCamera(cameraShakeDuration, cameraShakeIntensity);
+
+        if (currentHP <= 0f)
+            OnPlayerFainted?.Invoke();
     }
 
     private void TriggerHitFlash()
@@ -210,6 +214,28 @@ public class PlayerStats : MonoBehaviour
         maxStamina = Mathf.Max(1f, maxStamina);
         currentHP = maxHP;
         currentStamina = maxStamina;
+
+        OnHPChanged?.Invoke(currentHP, maxHP);
+        OnStaminaChanged?.Invoke(currentStamina, maxStamina);
+    }
+
+    public void SetStatsFromSave(float hp, float maxHpValue, float stamina, float maxStaminaValue)
+    {
+        maxHP = Mathf.Max(1f, maxHpValue);
+        maxStamina = Mathf.Max(1f, maxStaminaValue);
+        currentHP = Mathf.Clamp(hp, 1f, maxHP);
+        currentStamina = Mathf.Clamp(stamina, 0f, maxStamina);
+
+        OnHPChanged?.Invoke(currentHP, maxHP);
+        OnStaminaChanged?.Invoke(currentStamina, maxStamina);
+    }
+
+    public void RestoreStatsRatio(float hpRatio, float staminaRatio)
+    {
+        maxHP = Mathf.Max(1f, maxHP);
+        maxStamina = Mathf.Max(1f, maxStamina);
+        currentHP = Mathf.Clamp(maxHP * Mathf.Clamp01(hpRatio), 1f, maxHP);
+        currentStamina = Mathf.Clamp(maxStamina * Mathf.Clamp01(staminaRatio), 0f, maxStamina);
 
         OnHPChanged?.Invoke(currentHP, maxHP);
         OnStaminaChanged?.Invoke(currentStamina, maxStamina);

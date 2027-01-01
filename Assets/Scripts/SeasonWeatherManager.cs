@@ -590,6 +590,27 @@ public class SeasonWeatherManager : MonoBehaviour
         OnWeatherChanged?.Invoke(currentWeather);
     }
 
+    public void RestoreStateFromSave(int day, Season season, WeatherType weather, WeatherType nextWeather, float hour)
+    {
+        currentDay = Mathf.Max(1, day);
+        daysPerSeason = Mathf.Max(1, daysPerSeason);
+        dayInCurrentSeason = ((currentDay - 1) % daysPerSeason) + 1;
+        currentSeason = season;
+        currentWeather = SanitizeWeatherForSeason(weather, currentSeason);
+        tomorrowWeather = SanitizeWeatherForSeason(nextWeather, currentSeason);
+        currentHour = Mathf.Clamp(hour, 0f, 23.99f);
+        lastNotifiedHour = Mathf.FloorToInt(currentHour);
+        accumulatedGrowthHours = 0f;
+
+        SyncToTimeManager();
+        ApplyAtmosphereImmediate();
+        UpdateHudLabel();
+
+        OnSeasonChanged?.Invoke(currentSeason);
+        OnWeatherChanged?.Invoke(currentWeather);
+        OnHourChanged?.Invoke(lastNotifiedHour);
+    }
+
     public float GetCropMutationWeatherBonus()
     {
         switch (currentWeather)
