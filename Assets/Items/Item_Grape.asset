@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_Grape
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: Nho Leo
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: bdbc96a9858968f4583ea108ee7ce9cd, type: 3}
   toolType: 0
   isStackable: 1
   description: "Ch\xF9m Nho Leo t\xEDm m\u1ECDng h\xE1i t\u1EEB gi\xE0n g\u1ED7, gi\xFAp h\u1ED3i HP v\xE0 Th\u1EC3 l\u1EF1c."
@@ -35,6 +35,12 @@ MonoBehaviour:
   isMultiHarvest: 1
   regrowTime: 24
   trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0

@@ -87,8 +87,8 @@ public class MainMenuController : MonoBehaviour
     private bool suppressSettingsCallbacks;
     private bool isLoadingScene;
 
-    private static readonly Color BiomeActiveCol = new Color(0.20f, 0.62f, 0.46f, 1f);
-    private static readonly Color BiomeInactiveCol = new Color(0.20f, 0.25f, 0.34f, 1f);
+    private static readonly Color BiomeActiveCol = new Color(0.282f, 0.780f, 0.557f, 1f);   // Mint #48C78E
+    private static readonly Color BiomeInactiveCol = new Color(0.95f, 0.96f, 0.98f, 0.92f); // Soft Pastel Milk
     private static readonly string[] RandomIslandNames =
     {
         "Đảo Slime Xanh", "Đảo Mây Trôi", "Đảo San Hô Nhỏ", "Đảo Pha Lê", "Đảo Hoa Nắng", "Đảo Sương Mai"
@@ -160,16 +160,28 @@ public class MainMenuController : MonoBehaviour
     public void SelectBiome(IslandBiome biome)
     {
         selectedBiome = biome;
-        SetBtnColor(biomeMeadowButton, biome == IslandBiome.Meadow ? BiomeActiveCol : BiomeInactiveCol);
-        SetBtnColor(biomeTropicalButton, biome == IslandBiome.Tropical ? BiomeActiveCol : BiomeInactiveCol);
-        SetBtnColor(biomeCrystalButton, biome == IslandBiome.Crystal ? BiomeActiveCol : BiomeInactiveCol);
-        SetBtnColor(biomeFrostButton, biome == IslandBiome.Frost ? BiomeActiveCol : BiomeInactiveCol);
+        SetBiomeCardVisual(biomeMeadowButton, IslandBiome.Meadow, biome == IslandBiome.Meadow);
+        SetBiomeCardVisual(biomeTropicalButton, IslandBiome.Tropical, biome == IslandBiome.Tropical);
+        SetBiomeCardVisual(biomeCrystalButton, IslandBiome.Crystal, biome == IslandBiome.Crystal);
+        SetBiomeCardVisual(biomeFrostButton, IslandBiome.Frost, biome == IslandBiome.Frost);
 
         if (biomeDescriptionText != null)
         {
             biomeDescriptionText.text =
                 $"<b>{IslandProfile.GetBiomeDisplayName(biome)}</b>: {IslandProfile.GetBiomeDescription(biome)}";
         }
+    }
+
+    private static void SetBiomeCardVisual(Button btn, IslandBiome biome, bool active)
+    {
+        if (btn == null) return;
+        Image img = btn.GetComponent<Image>();
+        if (img != null)
+            img.color = active ? PastelPalette.GetBiomeAccent(biome) : PastelPalette.GetBiomeCardBg(biome);
+
+        TMP_Text txt = btn.GetComponentInChildren<TMP_Text>();
+        if (txt != null)
+            txt.color = active ? Color.white : PastelPalette.Ink;
     }
 
     public void RandomizeIslandSeedField()

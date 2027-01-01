@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_MythrilOre
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "Qu\u1EB7ng Tinh Th\u1EC3"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 9f9966d5bfff6aa44889cfa414c4c130, type: 3}
   toolType: 11
   isStackable: 1
   description: "MythrilOre - Kho\xE1ng th\u1EA1ch huy\u1EC1n tho\u1EA1i s\xE2u trong r\u1EEBng B\u1EAFc v\u1EDBi s\u1EE9c m\u1EA1nh v\xE0 ma thu\u1EADt v\u01B0\u1EE3t tr\u1ED9i."
@@ -31,6 +31,16 @@ MonoBehaviour:
   attackKnockback: 6
   pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0
@@ -41,6 +51,14 @@ MonoBehaviour:
   fertilizerDurationHours: 48
   buyPrice: 190
   sellPrice: 95
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
   healAmount: 0
   staminaRestoreAmount: 0
   baseNutrition: 0

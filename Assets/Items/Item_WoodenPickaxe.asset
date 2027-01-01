@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_WoodenPickaxe
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "Cu\u1ED1c Chim G\u1ED7"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: b3a712a3ff7f2cd4780ba19a9748c8c1, type: 3}
   toolType: 10
   isStackable: 0
   description: "WoodenPickaxe - Cu\u1ED1c chim c\u01A1 b\u1EA3n c\u1EA5p 1 d\xF9ng khai th\xE1c \u0110\xE1 v\xE0 Qu\u1EB7ng \u0110\u1ED3ng."
@@ -21,12 +21,26 @@ MonoBehaviour:
   isConsumable: 0
   axeDamage: 1
   miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
   attackDamage: 6
   attackRange: 2.1
   attackCooldown: 0.45
   attackKnockback: 5
   pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0
@@ -37,6 +51,14 @@ MonoBehaviour:
   fertilizerDurationHours: 48
   buyPrice: 65
   sellPrice: 30
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
   healAmount: 0
   staminaRestoreAmount: 0
   baseNutrition: 0

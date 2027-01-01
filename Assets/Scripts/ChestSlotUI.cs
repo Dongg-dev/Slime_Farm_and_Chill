@@ -25,14 +25,59 @@ public class ChestSlotUI : MonoBehaviour
 
         bool isEmpty = slotData == null || slotData.IsEmpty || slotData.item == null;
 
+        bool hasSpecialRarity = !isEmpty && (slotData.HasMutation || slotData.HasForgedData || slotData.HasCaughtFish);
+        Color rarityColor = hasSpecialRarity ? slotData.GetRarityColor() : Color.white;
+
         if (backgroundImage != null)
-            backgroundImage.color = isEmpty ? emptyBg : occupiedBg;
+        {
+            if (PastelSprites.Slot != null)
+            {
+                backgroundImage.sprite = PastelSprites.Slot;
+                backgroundImage.type = Image.Type.Sliced;
+                if (hasSpecialRarity)
+                {
+                    Color rarityPastelBg = Color.Lerp(Color.white, rarityColor, 0.18f);
+                    rarityPastelBg.a = 0.97f;
+                    backgroundImage.color = rarityPastelBg;
+                }
+                else
+                {
+                    backgroundImage.color = isEmpty ? new Color(0.91f, 0.87f, 0.82f, 0.65f) : new Color(0.96f, 0.93f, 0.88f, 0.96f);
+                }
+            }
+            else
+            {
+                backgroundImage.color = isEmpty ? emptyBg : (hasSpecialRarity ? Color.Lerp(Color.white, rarityColor, 0.18f) : occupiedBg);
+            }
+        }
+
+        if (labelText != null)
+            labelText.color = PastelPalette.Ink;
 
         if (rarityOutline != null)
         {
-            bool hasSpecialRarity = !isEmpty && (slotData.HasMutation || slotData.HasForgedData || slotData.HasCaughtFish);
-            rarityOutline.effectColor = hasSpecialRarity ? slotData.GetRarityColor() : new Color(1f, 1f, 1f, 0.22f);
+            rarityOutline.effectColor = hasSpecialRarity ? rarityColor : new Color(0.49f, 0.42f, 0.37f, 0.16f);
             rarityOutline.effectDistance = new Vector2(2f, -2f);
+        }
+
+        if (iconImage == null)
+        {
+            Transform iconTr = transform.Find("ItemIcon");
+            if (iconTr != null) iconImage = iconTr.GetComponent<Image>();
+            else
+            {
+                GameObject iconGo = new GameObject("ItemIcon", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+                iconGo.transform.SetParent(transform, false);
+                iconGo.transform.SetAsFirstSibling();
+                RectTransform rt = iconGo.GetComponent<RectTransform>();
+                rt.anchorMin = Vector2.zero;
+                rt.anchorMax = Vector2.one;
+                rt.offsetMin = new Vector2(8f, 8f);
+                rt.offsetMax = new Vector2(-8f, -8f);
+                iconImage = iconGo.GetComponent<Image>();
+                iconImage.preserveAspect = true;
+                iconImage.raycastTarget = false;
+            }
         }
 
         if (isEmpty)
@@ -42,39 +87,28 @@ public class ChestSlotUI : MonoBehaviour
         }
         else
         {
+            bool hasIcon = slotData.item.icon != null;
             if (iconImage != null)
             {
                 iconImage.sprite = slotData.item.icon;
-                iconImage.enabled = slotData.item.icon != null;
+                iconImage.color = Color.white;
+                iconImage.preserveAspect = true;
+                iconImage.enabled = hasIcon;
             }
 
             if (labelText != null)
             {
-                if (slotData.HasMutation)
+                if (hasIcon)
                 {
-                    string hexColor = ColorUtility.ToHtmlStringRGB(slotData.mutationInstance.badgeColor);
-                    string qtySuffix = slotData.item.isStackable ? $"\nx{slotData.amount}" : string.Empty;
-                    labelText.text = $"{slotData.item.itemName}\n<color=#{hexColor}><size=78%>[{slotData.mutationInstance.mutationName}]</size></color>{qtySuffix}";
-                }
-                else if (slotData.HasForgedData)
-                {
-                    MutationRarity r = slotData.forgedData.EffectiveRarity;
-                    string hexColor = MutationRarityUtility.GetHexColor(r);
-                    labelText.text = $"{slotData.GetDisplayName()}\n<color=#{hexColor}><size=78%>[{MutationRarityUtility.GetDisplayName(r)}]</size></color>";
-                }
-                else if (slotData.HasCaughtFish)
-                {
-                    string hexColor = MutationRarityUtility.GetHexColor(slotData.caughtFish.rarity);
-                    string qtySuffix = slotData.amount > 1 ? $" x{slotData.amount}" : string.Empty;
-                    labelText.text = $"{slotData.GetDisplayName()}{qtySuffix}\n<color=#{hexColor}><size=78%>[{slotData.caughtFish.weightKg:0.##}kg]</size></color>";
-                }
-                else if (slotData.item.isStackable)
-                {
-                    labelText.text = $"{slotData.item.itemName}\nx{slotData.amount}";
+                    labelText.alignment = TextAlignmentOptions.BottomRight;
+                    labelText.fontSize = 12.5f;
+                    labelText.margin = new Vector4(3f, 2f, 5f, 3f);
+                    labelText.text = slotData.item.isStackable && slotData.amount > 1 ? $"<b>x{slotData.amount}</b>" : string.Empty;
                 }
                 else
                 {
-                    labelText.text = slotData.item.itemName;
+                    labelText.alignment = TextAlignmentOptions.Center;
+                    labelText.text = slotData.item.isStackable ? $"{slotData.item.itemName}\nx{slotData.amount}" : slotData.item.itemName;
                 }
             }
         }

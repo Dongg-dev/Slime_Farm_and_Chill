@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_StoneChunk
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "\u0110\xE1"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: d7251f61f1f78be4fa151fce0e111500, type: 3}
   toolType: 0
   isStackable: 1
   description: "StoneChunk - Kh\u1ED1i \u0111\xE1 th\xF4 khai th\xE1c t\u1EEB m\u1ECF \u0111\xE1."
@@ -21,12 +21,26 @@ MonoBehaviour:
   isConsumable: 0
   axeDamage: 1
   miningPower: 0
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
   attackDamage: 0
   attackRange: 2.2
   attackCooldown: 0.45
   attackKnockback: 6
   pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0
@@ -37,6 +51,14 @@ MonoBehaviour:
   fertilizerDurationHours: 48
   buyPrice: 12
   sellPrice: 6
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
   healAmount: 0
   staminaRestoreAmount: 0
   baseNutrition: 0

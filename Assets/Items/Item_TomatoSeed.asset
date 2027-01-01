@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_TomatoSeed
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "H\u1EA1t C\xE0 Chua Gi\xE0n"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 6f81b957377007f46997890607e79889, type: 3}
   toolType: 2
   isStackable: 1
   description: "Gi\u1ED1ng C\xE0 Chua Gi\xE0n leo (thu ho\u1EA1ch nhi\u1EC1u \u0111\u1EE3t). C\u1EA7n d\u1EF1ng Khung Gi\xE0n G\u1ED7 tr\u01B0\u1EDBc khi tr\u1ED3ng."
@@ -35,6 +35,12 @@ MonoBehaviour:
   isMultiHarvest: 1
   regrowTime: 24
   trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0

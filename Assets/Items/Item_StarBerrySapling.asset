@@ -13,21 +13,54 @@ MonoBehaviour:
   m_Name: Item_StarBerrySapling
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "C\xE2y gi\u1ED1ng D\xE2u Tinh T\xFA"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 74dc09eba1ccd264fbe6e0037a0579b0, type: 3}
   toolType: 8
   isStackable: 1
   description: "C\xE2y \u0103n qu\u1EA3 test: t\u1EC9 l\u1EC7 \u0111\u1ED9t bi\u1EBFn m\u1ED7i qu\u1EA3 18% (Kh\u1ED5ng l\u1ED3 ho\u1EB7c Tinh T\xFA)."
   equipmentSlot: 0
   isConsumable: 0
+  axeDamage: 1
+  miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
+  attackDamage: 0
+  attackRange: 2.2
+  attackCooldown: 0.45
+  attackKnockback: 6
+  pickupPrefab: {fileID: 0}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 11400000, guid: 945d32c4b8dcc6d43aecd574073d6702, type: 2}
   cropPrefab: {fileID: 0}
   fertilizerType: 0
   fertilizerExpMultiplier: 1.5
+  mutationChanceBonus: 0
+  growthSpeedBonus: 0
   instantExpAmount: 24
   fertilizerDurationHours: 48
   buyPrice: 120
   sellPrice: 60
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
+  healAmount: 0
+  staminaRestoreAmount: 0
   baseNutrition: 0
   baseHealAmount: 0
   baseSellValue: 0

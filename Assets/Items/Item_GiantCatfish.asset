@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_GiantCatfish
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "C\xE1 Tr\xEA Kh\u1ED5ng L\u1ED3"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: af532bb66374dd441ab4033c8eb2056d, type: 3}
   toolType: 15
   isStackable: 1
   description: "Qu\xE1i v\u1EADt \u0111\xE1y s\xF4ng c\u1EF1c kh\u1ECFe, v\xF9ng v\u1EABy d\u1EEF d\u1ED9i khi\u1EBFn d\xE2y c\xE2u c\u0103ng t\u1ED9t \u0111\u1ED9."
@@ -31,6 +31,16 @@ MonoBehaviour:
   attackKnockback: 6
   pickupPrefab: {fileID: 0}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0

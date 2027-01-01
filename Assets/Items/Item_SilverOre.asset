@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_SilverOre
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "Qu\u1EB7ng B\u1EA1c"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 83c8b5cf51716254ab58795d35f00761, type: 3}
   toolType: 11
   isStackable: 1
   description: "SilverOre - Kim lo\u1EA1i qu\xFD nh\u1EB9 tay, mang \u0111\u1ED9 tinh khi\u1EBFt ma thu\u1EADt cao."
@@ -31,6 +31,16 @@ MonoBehaviour:
   attackKnockback: 6
   pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0
@@ -41,6 +51,14 @@ MonoBehaviour:
   fertilizerDurationHours: 48
   buyPrice: 110
   sellPrice: 55
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
   healAmount: 0
   staminaRestoreAmount: 0
   baseNutrition: 0

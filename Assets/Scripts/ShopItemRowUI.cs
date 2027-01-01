@@ -20,23 +20,28 @@ public class ShopItemRowUI : MonoBehaviour
     public Button sellAllButton;
     public TMP_Text sellAllButtonText;
 
-    private static readonly Color DefaultRowColor = new Color(0.16f, 0.19f, 0.24f, 0.96f);
-    private static readonly Color DefaultIconBgColor = new Color(0.22f, 0.25f, 0.31f, 1f);
-    private static readonly Color BuyButtonColor = new Color(0.18f, 0.56f, 0.34f, 1f);
-    private static readonly Color SellButtonColor = new Color(0.82f, 0.50f, 0.14f, 1f);
-    private static readonly Color DisabledButtonColor = new Color(0.32f, 0.35f, 0.40f, 1f);
+    private static readonly Color DefaultRowColor = new Color(0.96f, 0.93f, 0.88f, 0.94f);
+    private static readonly Color DefaultIconBgColor = new Color(0.91f, 0.87f, 0.81f, 1f);
+    private static readonly Color BuyButtonColor = PastelPalette.Mint;
+    private static readonly Color SellButtonColor = PastelPalette.Honey;
+    private static readonly Color DisabledButtonColor = new Color(0.80f, 0.77f, 0.73f, 0.85f);
 
     public void SetupForBuy(ItemData item, bool canAfford, bool hasInventorySpace, Action onBuyClicked)
     {
         if (item == null) return;
 
+        ApplyPastelRowStyle();
         SetIcon(item.icon, false, Color.clear);
 
         if (nameText != null)
+        {
+            nameText.color = PastelPalette.Ink;
             nameText.text = item.itemName;
+        }
 
         if (infoText != null)
         {
+            infoText.color = PastelPalette.InkSoft;
             string desc = !string.IsNullOrWhiteSpace(item.description)
                 ? item.description.Trim()
                 : $"Loại: {item.toolType}";
@@ -45,10 +50,10 @@ public class ShopItemRowUI : MonoBehaviour
 
         if (priceText != null)
         {
-            string colorHex = canAfford ? "FFD147" : "FF6B6B";
+            string colorHex = canAfford ? "C47D00" : "D9384F";
             priceText.text = item.buyPrice > 0
-                ? $"<color=#{colorHex}>{item.buyPrice:N0} G</color>"
-                : "<color=#999999>Không bán</color>";
+                ? $"<color=#{colorHex}><b>{item.buyPrice:N0} G</b></color>"
+                : "<color=#7D6B5E>Không bán</color>";
         }
 
         bool interactable = item.buyPrice > 0 && canAfford && hasInventorySpace;
@@ -58,6 +63,16 @@ public class ShopItemRowUI : MonoBehaviour
 
         ConfigureActionButton(btnLabel, interactable, BuyButtonColor, onBuyClicked);
         HideSellAllButton();
+    }
+
+    private void ApplyPastelRowStyle()
+    {
+        if (rowBackground != null)
+            PastelSprites.ApplySliced(rowBackground, PastelSprites.Card20, DefaultRowColor);
+        if (iconBackground != null)
+            PastelSprites.ApplySliced(iconBackground, PastelSprites.Slot, DefaultIconBgColor);
+        if (infoText != null)
+            infoText.color = PastelPalette.InkSoft;
     }
 
     public void SetupForSell(InventorySlot slot, Action onSellOneClicked, Action onSellAllClicked)
@@ -70,10 +85,12 @@ public class ShopItemRowUI : MonoBehaviour
         bool hasRarity = hasMutation || hasFish || hasForged;
         Color rarityColor = hasRarity ? slot.GetRarityColor() : Color.clear;
 
+        ApplyPastelRowStyle();
         SetIcon(slot.item.icon, hasRarity, rarityColor);
 
         if (nameText != null)
         {
+            nameText.color = PastelPalette.Ink;
             if (hasMutation)
             {
                 slot.mutationInstance.EnsureQualityEvaluated();

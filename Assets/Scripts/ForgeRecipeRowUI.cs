@@ -54,15 +54,20 @@ public class ForgeRecipeRowUI : MonoBehaviour
 
         if (nameText != null)
         {
+            nameText.color = PastelPalette.Ink;
             string qty = recipe.resultAmount > 1 ? $" x{recipe.resultAmount}" : string.Empty;
             nameText.text = $"{recipe.GetDisplayTitle()}{qty}";
         }
 
         if (statsText != null)
+        {
+            statsText.color = PastelPalette.InkSoft;
             statsText.text = BuildStatsSummary(result);
+        }
 
         if (ingredientsText != null)
         {
+            ingredientsText.color = PastelPalette.InkSoft;
             StringBuilder sb = new StringBuilder();
             if (recipe.ingredients != null)
             {
@@ -73,7 +78,7 @@ public class ForgeRecipeRowUI : MonoBehaviour
 
                     int owned = hotbar != null ? hotbar.GetItemCount(ing.item) : 0;
                     int needed = Mathf.Max(1, ing.amount);
-                    string hex = owned >= needed ? "#5CE67E" : "#FF6464";
+                    string hex = owned >= needed ? "#26A66D" : "#D9384F";
 
                     if (sb.Length > 0) sb.Append("   ");
                     sb.Append($"<color={hex}>{ing.item.itemName} {owned}/{needed}</color>");

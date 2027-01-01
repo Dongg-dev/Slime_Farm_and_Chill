@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_IronSword
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "Ki\u1EBFm S\u1EAFt"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 0031ad2907c8e6844858c8fbed9a502d, type: 3}
   toolType: 9
   isStackable: 0
   description: "IronSword - Ki\u1EBFm r\xE8n b\u1EB1ng s\u1EAFt b\xE9n, s\xE1t th\u01B0\u01A1ng v\xE0 t\u1EA7m \u0111\xE1nh v\u01B0\u1EE3t tr\u1ED9i Ki\u1EBFm G\u1ED7."
@@ -21,12 +21,26 @@ MonoBehaviour:
   isConsumable: 0
   axeDamage: 1
   miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
   attackDamage: 30
   attackRange: 2.6
   attackCooldown: 0.35
   attackKnockback: 7.5
   pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0
@@ -37,6 +51,14 @@ MonoBehaviour:
   fertilizerDurationHours: 48
   buyPrice: 220
   sellPrice: 110
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
   healAmount: 0
   staminaRestoreAmount: 0
   baseNutrition: 0

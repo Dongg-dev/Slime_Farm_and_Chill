@@ -188,26 +188,37 @@ public class StarseaVoyageUI : MonoBehaviour
     {
         GameObject row = new GameObject($"Islet_{dest.seed}", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
         row.transform.SetParent(destinationListContainer, false);
-        row.GetComponent<Image>().color = new Color(0.13f, 0.18f, 0.27f, 0.96f);
+        PastelSprites.ApplySliced(row.GetComponent<Image>(), PastelSprites.Card20, PastelPalette.GlassStarseaRow);
 
         LayoutElement le = row.AddComponent<LayoutElement>();
         le.preferredHeight = 96f;
         le.minHeight = 96f;
 
         HorizontalLayoutGroup hlg = row.AddComponent<HorizontalLayoutGroup>();
-        hlg.padding = new RectOffset(18, 18, 10, 10);
-        hlg.spacing = 14f;
+        hlg.padding = new RectOffset(18, 18, 12, 12);
+        hlg.spacing = 16f;
         hlg.childAlignment = TextAnchor.MiddleLeft;
         hlg.childControlWidth = true;
         hlg.childControlHeight = true;
         hlg.childForceExpandWidth = false;
 
+        // Quả cầu hành tinh mini phát sáng theo Quần xã (giống bản mẫu HTML!)
+        GameObject orb = new GameObject("PlanetOrb", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+        orb.transform.SetParent(row.transform, false);
+        Image orbImg = orb.GetComponent<Image>();
+        if (PastelSprites.Circle != null) orbImg.sprite = PastelSprites.Circle;
+        orbImg.color = PastelPalette.GetBiomeAccent(dest.biome);
+        LayoutElement ole = orb.AddComponent<LayoutElement>();
+        ole.preferredWidth = 54f;
+        ole.minWidth = 54f;
+        ole.preferredHeight = 54f;
+
         GameObject txtGo = new GameObject("Info", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
         txtGo.transform.SetParent(row.transform, false);
         TextMeshProUGUI tmp = txtGo.GetComponent<TextMeshProUGUI>();
         tmp.text =
-            $"<b>{dest.isletName}</b>   <color=#74B9FF>[{IslandProfile.GetBiomeDisplayName(dest.biome)} • #{dest.seed}]</color>\n" +
-            $"<size=85%><color=#DFE6E9>{dest.highlightNote}</color></size>";
+            $"<b>{dest.isletName}</b>   <color=#FFC857>[{IslandProfile.GetBiomeDisplayName(dest.biome)} • #{dest.seed}]</color>\n" +
+            $"<size=85%><color=#E8EEFF>{dest.highlightNote}</color></size>";
         tmp.fontSize = 19f;
         tmp.color = Color.white;
         tmp.richText = true;
@@ -217,18 +228,19 @@ public class StarseaVoyageUI : MonoBehaviour
 
         GameObject btnGo = new GameObject("Btn_Sail", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Button));
         btnGo.transform.SetParent(row.transform, false);
-        btnGo.GetComponent<Image>().color = new Color(0.18f, 0.56f, 0.78f, 1f);
+        PastelSprites.ApplySliced(btnGo.GetComponent<Image>(), PastelSprites.Pill, PastelPalette.Honey);
+        btnGo.AddComponent<PastelBouncyButton>();
         LayoutElement ble = btnGo.AddComponent<LayoutElement>();
-        ble.preferredWidth = 160f;
-        ble.minWidth = 160f;
-        ble.preferredHeight = 48f;
+        ble.preferredWidth = 148f;
+        ble.minWidth = 148f;
+        ble.preferredHeight = 46f;
 
         GameObject btxtGo = new GameObject("Text", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
         btxtGo.transform.SetParent(btnGo.transform, false);
         TextMeshProUGUI btmp = btxtGo.GetComponent<TextMeshProUGUI>();
         btmp.text = "<b>Ra Khơi ★</b>";
-        btmp.fontSize = 19f;
-        btmp.color = Color.white;
+        btmp.fontSize = 18f;
+        btmp.color = PastelPalette.Ink;
         btmp.alignment = TextAlignmentOptions.Center;
         btmp.rectTransform.anchorMin = Vector2.zero;
         btmp.rectTransform.anchorMax = Vector2.one;

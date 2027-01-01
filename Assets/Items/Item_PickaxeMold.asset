@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_PickaxeMold
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "Khu\xF4n \u0110\xFAc Cu\u1ED1c Chim"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 72e1aa72fd71c0d4c8f0e7137b0826c0, type: 3}
   toolType: 12
   isStackable: 0
   description: "PickaxeMold - Khu\xF4n d\xF9ng \u0111\u1EC3 \u0111\xFAc Cu\u1ED1c Chim h\u1EE3p kim t\u1EA1i l\xF2 r\xE8n."
@@ -31,6 +31,16 @@ MonoBehaviour:
   attackKnockback: 6
   pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0
@@ -41,6 +51,14 @@ MonoBehaviour:
   fertilizerDurationHours: 48
   buyPrice: 85
   sellPrice: 42
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
   healAmount: 0
   staminaRestoreAmount: 0
   baseNutrition: 0

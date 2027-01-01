@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_BambooFishingRod
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "C\u1EA7n C\xE2u Tre"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 63015cd37b5e592468cd43fba82b434a, type: 3}
   toolType: 14
   isStackable: 0
   description: "C\u1EA7n c\xE2u tre nh\u1EB9 nh\xE0ng, th\xEDch h\u1EE3p c\xE2u c\xE1 d\u1ECDc b\u1EDD s\xF4ng v\xE0 h\u1ED3 r\u1EEBng."
@@ -31,6 +31,16 @@ MonoBehaviour:
   attackKnockback: 6
   pickupPrefab: {fileID: 0}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0

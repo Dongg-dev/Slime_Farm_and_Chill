@@ -13,19 +13,34 @@ MonoBehaviour:
   m_Name: Item_MutationFertilizer
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "Ph\xE2n \u0110\u1ED9t Bi\u1EBFn"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: faa9d29f383056d4d85c2b45e83a886b, type: 3}
   toolType: 7
   isStackable: 1
   description: "MutationFertilizer - \u1EE6 k\xE8m Nh\u1EF1a Slime, t\u0103ng m\u1EA1nh +30% t\u1EC9 l\u1EC7 \u0111\u1ED9t bi\u1EBFn v\xE0 +25% t\u1ED1c \u0111\u1ED9 m\u1ECDc."
   equipmentSlot: 0
   isConsumable: 0
   axeDamage: 1
+  miningPower: 1
+  hardness: 10
+  lightness: 10
+  magicPurity: 5
+  oreColor: {r: 0.65, g: 0.68, b: 0.72, a: 1}
   attackDamage: 0
   attackRange: 2.2
   attackCooldown: 0.45
   attackKnockback: 6
   pickupPrefab: {fileID: 643949193716166694, guid: b6d2e4a8cb6c9da47bba2788e2f2708c, type: 3}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 5
@@ -36,6 +51,14 @@ MonoBehaviour:
   fertilizerDurationHours: 48
   buyPrice: 75
   sellPrice: 35
+  maxCastDistance: 12
+  lineStrength: 25
+  reelSpeed: 6
+  minWeight: 0.3
+  maxWeight: 2
+  fightStrength: 10
+  staminaDuration: 12
+  rarityWeight: 35
   healAmount: 0
   staminaRestoreAmount: 0
   baseNutrition: 0

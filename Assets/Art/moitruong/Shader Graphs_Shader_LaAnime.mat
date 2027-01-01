@@ -71,7 +71,7 @@ Material:
     - _WindSpeed: 1.25
     - _WindStrength: 0.13
     m_Colors:
-    - _BaseColor: {r: 0.16627312, g: 0.70418626, b: 0.23569277, a: 1}
+    - _BaseColor: {r: 0.16627279, g: 0.70418626, b: 0.23569241, a: 1}
     - _RimColor: {r: 0.92, g: 0.98, b: 0.62, a: 1}
     - _ShadowColor: {r: 0.32, g: 0.62, b: 0.6, a: 1}
     - _TipColor: {r: 0.46, g: 0.86, b: 0.22, a: 1}

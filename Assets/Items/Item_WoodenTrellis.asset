@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_WoodenTrellis
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "Khung Gi\xE0n G\u1ED7"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: f8c82db622ec04c42995570341493250, type: 3}
   toolType: 16
   isStackable: 1
   description: "D\u1EF1ng khung gi\xE0n g\u1ED7 l\xEAn \xF4 \u0111\u1EA5t \u0111\xE3 cu\u1ED1c \u0111\u1EC3 tr\u1ED3ng c\xE1c lo\u1EA1i c\xE2y gi\xE0n leo (nh\u01B0 C\xE0 chua)."
@@ -35,6 +35,12 @@ MonoBehaviour:
   isMultiHarvest: 1
   regrowTime: 24
   trellisPrefab: {fileID: 8721526013435718499, guid: 094052e7448e5c8439ba0ad24144037e, type: 3}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0

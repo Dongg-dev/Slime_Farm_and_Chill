@@ -36,20 +36,26 @@ public class CraftingRecipeRowUI : MonoBehaviour
         }
 
         if (nameText != null)
+        {
+            nameText.color = PastelPalette.Ink;
             nameText.text = recipe.GetDisplayName();
+        }
 
         if (amountText != null)
         {
             int amt = Mathf.Max(1, recipe.resultAmount);
             amountText.text = amt > 1 ? $"x{amt}" : "x1";
-            amountText.color = canCraft ? new Color(0.55f, 0.96f, 0.62f, 1f) : new Color(0.75f, 0.78f, 0.85f, 0.85f);
+            amountText.color = canCraft ? PastelPalette.Mint : PastelPalette.InkSoft;
         }
 
         if (craftableDot != null)
-            craftableDot.color = canCraft ? new Color(0.30f, 0.92f, 0.48f, 1f) : new Color(0.92f, 0.34f, 0.34f, 0.85f);
+            craftableDot.color = canCraft ? PastelPalette.Mint : PastelPalette.Peach;
 
         if (backgroundImage != null)
-            backgroundImage.color = isSelected ? selectedBg : normalBg;
+        {
+            Color bg = isSelected ? PastelPalette.MintLight : new Color(0.96f, 0.93f, 0.88f, 0.92f);
+            PastelSprites.ApplySliced(backgroundImage, PastelSprites.Card20, bg);
+        }
 
         if (selectButton != null)
         {

@@ -24,10 +24,37 @@ public class HotbarSlotUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     void Awake()
     {
         if (backgroundImage == null) backgroundImage = GetComponent<Image>();
+        EnsureIconVisual();
         if (iconImage != null) iconImage.raycastTarget = false;
         if (labelText != null) labelText.raycastTarget = false;
         EnsureBorderVisual();
         ApplyBorderColor(defaultBorderColor);
+    }
+
+    private void EnsureIconVisual()
+    {
+        if (iconImage == null)
+        {
+            Transform iconTr = transform.Find("ItemIcon");
+            if (iconTr != null)
+                iconImage = iconTr.GetComponent<Image>();
+        }
+
+        if (iconImage == null)
+        {
+            GameObject iconGo = new GameObject("ItemIcon", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
+            iconGo.transform.SetParent(transform, false);
+            iconGo.transform.SetAsFirstSibling();
+            RectTransform rt = iconGo.GetComponent<RectTransform>();
+            rt.anchorMin = Vector2.zero;
+            rt.anchorMax = Vector2.one;
+            rt.offsetMin = new Vector2(8f, 8f);
+            rt.offsetMax = new Vector2(-8f, -8f);
+            iconImage = iconGo.GetComponent<Image>();
+            iconImage.preserveAspect = true;
+            iconImage.raycastTarget = false;
+            iconImage.enabled = false;
+        }
     }
 
     private void EnsureBorderVisual()
@@ -93,17 +120,48 @@ public class HotbarSlotUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
     public void UpdateUI(InventorySlot slotData, bool isSelected, Color normalColor, Color selectedColor, Color fallbackBorderColor)
     {
         if (backgroundImage == null) backgroundImage = GetComponent<Image>();
+        EnsureIconVisual();
         EnsureBorderVisual();
+
+        bool isEmpty = slotData == null || slotData.IsEmpty;
+        bool hasSpecialRarity = !isEmpty && (slotData.HasMutation || slotData.HasForgedData || slotData.HasCaughtFish);
+        Color rarityColor = hasSpecialRarity ? slotData.GetRarityColor() : Color.white;
 
         if (backgroundImage != null)
         {
-            backgroundImage.color = isSelected ? selectedColor : normalColor;
-            transform.localScale = isSelected ? Vector3.one * 1.1f : Vector3.one;
+            Sprite activeSp = PastelSprites.SlotActive;
+            Sprite normalSp = PastelSprites.Slot;
+            if (activeSp != null && normalSp != null)
+            {
+                backgroundImage.sprite = isSelected ? activeSp : normalSp;
+                backgroundImage.type = Image.Type.Sliced;
+
+                Color occupiedCream = new Color(0.96f, 0.93f, 0.88f, 0.96f);
+                Color emptyCream = new Color(0.91f, 0.87f, 0.82f, 0.65f);
+                // Pha nền pastel dịu theo màu phẩm chất giống ô chi tiết (ảnh 2)!
+                Color rarityPastelBg = Color.Lerp(Color.white, rarityColor, 0.18f);
+                rarityPastelBg.a = 0.97f;
+
+                if (isSelected)
+                    backgroundImage.color = hasSpecialRarity ? Color.Lerp(Color.white, rarityColor, 0.12f) : Color.white;
+                else if (hasSpecialRarity)
+                    backgroundImage.color = rarityPastelBg;
+                else
+                    backgroundImage.color = isEmpty ? emptyCream : occupiedCream;
+            }
+            else
+            {
+                backgroundImage.color = isSelected ? selectedColor : (hasSpecialRarity ? Color.Lerp(Color.white, rarityColor, 0.18f) : normalColor);
+            }
+            transform.localScale = isSelected ? Vector3.one * 1.10f : Vector3.one;
         }
 
-        Color targetBorderColor = (slotData != null && !slotData.IsEmpty && (slotData.HasMutation || slotData.HasForgedData || slotData.HasCaughtFish))
-            ? slotData.GetRarityColor()
-            : fallbackBorderColor;
+        if (labelText != null)
+            labelText.color = isEmpty ? PastelPalette.InkSoft : PastelPalette.Ink;
+
+        Color targetBorderColor = hasSpecialRarity
+            ? rarityColor
+            : (isSelected ? PastelPalette.Honey : new Color(0.49f, 0.42f, 0.37f, 0.18f));
         ApplyBorderColor(targetBorderColor);
 
         if (slotData == null || slotData.IsEmpty)
@@ -112,46 +170,60 @@ public class HotbarSlotUI : MonoBehaviour, IBeginDragHandler, IDragHandler, IEnd
             if (labelText != null)
             {
                 bool isHotbar = manager == null || slotIndex < manager.hotbarSize;
+                labelText.alignment = TextAlignmentOptions.Center;
+                labelText.fontSize = 13f;
                 labelText.text = isHotbar ? (slotIndex + 1).ToString() : string.Empty;
             }
         }
         else
         {
+            bool hasIcon = slotData.item.icon != null;
             if (iconImage != null)
             {
                 iconImage.sprite = slotData.item.icon;
-                iconImage.enabled = (slotData.item.icon != null);
+                iconImage.color = Color.white;
+                iconImage.preserveAspect = true;
+                iconImage.enabled = hasIcon;
             }
 
             if (labelText != null)
             {
-                if (slotData.HasMutation)
+                if (hasIcon)
                 {
-                    string hexColor = ColorUtility.ToHtmlStringRGB(slotData.mutationInstance.badgeColor);
-                    string qtySuffix = slotData.item.isStackable ? $"\nx{slotData.amount}" : string.Empty;
-                    labelText.text = $"{slotData.item.itemName}\n<color=#{hexColor}><size=80%>[{slotData.mutationInstance.mutationName}]</size></color>{qtySuffix}";
-                }
-                else if (slotData.HasForgedData)
-                {
-                    MutationRarity effRarity = slotData.forgedData.EffectiveRarity;
-                    string hexColor = MutationRarityUtility.GetHexColor(effRarity);
-                    string rarityName = MutationRarityUtility.GetDisplayName(effRarity);
-                    labelText.text = $"{slotData.GetDisplayName()}\n<color=#{hexColor}><size=80%>[{rarityName}]</size></color>";
-                }
-                else if (slotData.HasCaughtFish)
-                {
-                    string hexColor = MutationRarityUtility.GetHexColor(slotData.caughtFish.rarity);
-                    string rarityName = slotData.caughtFish.GetRarityDisplayName();
-                    string qtySuffix = slotData.amount > 1 ? $" x{slotData.amount}" : string.Empty;
-                    labelText.text = $"{slotData.GetDisplayName()}{qtySuffix}\n<color=#{hexColor}><size=80%>[{rarityName}]</size></color>";
-                }
-                else if (slotData.item.isStackable)
-                {
-                    labelText.text = $"{slotData.item.itemName}\nx{slotData.amount}";
+                    // Khi có icon: hiện badge số lượng / phẩm chất / cân nặng gọn gàng ở góc dưới-phải giống bản mẫu HTML!
+                    labelText.alignment = TextAlignmentOptions.BottomRight;
+                    labelText.fontSize = 12.5f;
+                    labelText.margin = new Vector4(3f, 2f, 5f, 3f);
+
+                    if (slotData.HasMutation)
+                    {
+                        labelText.text = (slotData.item.isStackable && slotData.amount > 1) ? $"<b>x{slotData.amount}</b>" : string.Empty;
+                    }
+                    else if (slotData.HasForgedData)
+                    {
+                        labelText.text = slotData.forgedData.enhanceLevel > 0 ? $"<b><color=#2E9E6E>+{slotData.forgedData.enhanceLevel}</color></b>" : string.Empty;
+                    }
+                    else if (slotData.HasCaughtFish)
+                    {
+                        labelText.text = $"<b>{slotData.caughtFish.weightKg:0.#}kg</b>";
+                    }
+                    else if (slotData.item.isStackable && slotData.amount > 1)
+                    {
+                        labelText.text = $"<b>x{slotData.amount}</b>";
+                    }
+                    else
+                    {
+                        labelText.text = string.Empty;
+                    }
                 }
                 else
                 {
-                    labelText.text = slotData.item.itemName;
+                    labelText.alignment = TextAlignmentOptions.Center;
+                    labelText.fontSize = 11.5f;
+                    labelText.margin = Vector4.zero;
+                    labelText.text = slotData.item.isStackable
+                        ? $"{slotData.item.itemName}\nx{slotData.amount}"
+                        : slotData.item.itemName;
                 }
             }
         }

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Item_CrucianCarp
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemName: "C\xE1 Di\u1EBFc"
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: 99d1ba09728255e4eb905526ac1c3da3, type: 3}
   toolType: 15
   isStackable: 1
   description: "Lo\xE0i c\xE1 nh\u1ECF hi\u1EC1n l\xE0nh s\u1ED1ng \u1EDF v\xF9ng n\u01B0\u1EDBc n\xF4ng, r\u1EA5t d\u1EC5 k\xE9o l\xEAn."
@@ -31,6 +31,16 @@ MonoBehaviour:
   attackKnockback: 6
   pickupPrefab: {fileID: 0}
   cropData: {fileID: 0}
+  requiresTrellis: 0
+  isMultiHarvest: 1
+  regrowTime: 24
+  trellisPrefab: {fileID: 0}
+  placeablePrefab: {fileID: 0}
+  snapToGrid: 1
+  gridSize: 2
+  requiresFoundation: 0
+  allowedSeasons: 000000000100000002000000i
+  canGrowInWinter: 0
   fruitTreeData: {fileID: 0}
   cropPrefab: {fileID: 0}
   fertilizerType: 0

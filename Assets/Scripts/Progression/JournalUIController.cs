@@ -193,14 +193,14 @@ public class JournalUIController : MonoBehaviour
 
         if (tracked == null && claimable <= 0)
         {
-            if (trackerTitleText != null) trackerTitleText.text = "SỔ TAY NÔNG TRẠI [J]";
-            if (trackerDetailText != null) trackerDetailText.text = "<color=#A3E4D7>Đã hoàn thành mục tiêu hiện tại!\nNhấn [J] để xem Kỹ năng & Bách khoa.</color>";
+            if (trackerTitleText != null) trackerTitleText.text = "NHIỆM VỤ [J]";
+            if (trackerDetailText != null) trackerDetailText.text = "<color=#2E9E6E>Đã hoàn thành mục tiêu!</color>\n<color=#7D6B5E>Nhấn [J] xem Kỹ năng & Bách khoa.</color>";
             return;
         }
 
         if (trackerTitleText != null)
         {
-            string badge = claimable > 0 ? $" <color=#FFEAA7>({claimable} thưởng!)</color>" : "";
+            string badge = claimable > 0 ? $" <color=#D98A00>({claimable} thưởng!)</color>" : "";
             trackerTitleText.text = $"NHIỆM VỤ [J]{badge}";
         }
 
@@ -208,11 +208,11 @@ public class JournalUIController : MonoBehaviour
         {
             if (tracked.CanClaim)
             {
-                trackerDetailText.text = $"<b>{tracked.title}</b>\n<color=#55EFC4>✓ Đã hoàn thành! Nhấn [J] nhận +{tracked.rewardGold:N0} G</color>";
+                trackerDetailText.text = $"<b>{tracked.title}</b>\n<color=#2E9E6E>✓ Xong! Nhấn [J] nhận +{tracked.rewardGold:N0} G</color>";
             }
             else
             {
-                trackerDetailText.text = $"<b>{tracked.title}</b>  <color=#FFEAA7>({tracked.currentCount}/{tracked.targetCount})</color>\n<size=88%><color=#DFE6E9>{tracked.description}</color></size>";
+                trackerDetailText.text = $"<b>{tracked.title}</b>  <color=#2E9E6E>({tracked.currentCount}/{tracked.targetCount})</color>\n<size=86%><color=#7D6B5E>{tracked.description}</color></size>";
             }
         }
     }
@@ -502,16 +502,20 @@ public class JournalUIController : MonoBehaviour
 
     private void UpdateTabButtonColors()
     {
-        SetButtonColor(tabQuestsButton, CurrentTab == JournalTab.Quests ? TabActiveColor : TabInactiveColor);
-        SetButtonColor(tabSkillsButton, CurrentTab == JournalTab.Skills ? TabActiveColor : TabInactiveColor);
-        SetButtonColor(tabAlmanacButton, CurrentTab == JournalTab.Almanac ? TabActiveColor : TabInactiveColor);
+        SetTabPillStyle(tabQuestsButton, CurrentTab == JournalTab.Quests);
+        SetTabPillStyle(tabSkillsButton, CurrentTab == JournalTab.Skills);
+        SetTabPillStyle(tabAlmanacButton, CurrentTab == JournalTab.Almanac);
     }
 
-    private static void SetButtonColor(Button btn, Color color)
+    private static void SetTabPillStyle(Button btn, bool active)
     {
         if (btn == null) return;
         Image img = btn.GetComponent<Image>();
-        if (img != null) img.color = color;
+        if (img != null)
+            PastelSprites.ApplySliced(img, PastelSprites.Pill, active ? PastelPalette.Mint : PastelPalette.GlassMilkSoft);
+        TMP_Text txt = btn.GetComponentInChildren<TMP_Text>();
+        if (txt != null)
+            txt.color = active ? Color.white : PastelPalette.InkSoft;
     }
 
     private void BindDataEvents()
@@ -555,7 +559,9 @@ public class JournalUIController : MonoBehaviour
     {
         GameObject go = new GameObject(name, typeof(RectTransform), typeof(CanvasRenderer), typeof(Image));
         go.transform.SetParent(parent, false);
-        go.GetComponent<Image>().color = bg;
+        // Dùng thẻ Frosted Milk pastel sáng (tự chuyển các màu nền tối cũ sang thẻ sữa mềm dễ đọc!)
+        Color pastelBg = (bg.r + bg.g + bg.b) < 1.2f ? PastelPalette.GlassMilkSoft : bg;
+        PastelSprites.ApplySliced(go.GetComponent<Image>(), PastelSprites.Card20, pastelBg);
         AddLayout(go, preferredHeight: height);
         return go;
     }
@@ -568,7 +574,8 @@ public class JournalUIController : MonoBehaviour
         tmp.text = content;
         tmp.fontSize = fontSize;
         tmp.alignment = align;
-        tmp.color = color;
+        // Chuyển chữ trắng thuần cũ trên thẻ danh sách sang Ink #4A3B32 dễ đọc trên nền Milk Glass
+        tmp.color = (color.r > 0.85f && color.g > 0.85f && color.b > 0.85f) ? PastelPalette.Ink : color;
         tmp.richText = true;
         tmp.textWrappingMode = TextWrappingModes.Normal;
         return tmp;
@@ -578,10 +585,17 @@ public class JournalUIController : MonoBehaviour
     {
         GameObject go = new GameObject("Button", typeof(RectTransform), typeof(CanvasRenderer), typeof(Image), typeof(Button));
         go.transform.SetParent(parent, false);
-        go.GetComponent<Image>().color = bg;
+        PastelSprites.ApplySliced(go.GetComponent<Image>(), PastelSprites.Pill, bg);
+        go.AddComponent<PastelBouncyButton>();
         AddLayout(go, preferredWidth: width, preferredHeight: height);
 
-        TMP_Text txt = CreateRowText(go.transform, $"<b>{label}</b>", 18, TextAlignmentOptions.Center, Color.white);
+        GameObject txtGo = new GameObject("Text", typeof(RectTransform), typeof(CanvasRenderer), typeof(TextMeshProUGUI));
+        txtGo.transform.SetParent(go.transform, false);
+        TextMeshProUGUI txt = txtGo.GetComponent<TextMeshProUGUI>();
+        txt.text = $"<b>{label}</b>";
+        txt.fontSize = 18f;
+        txt.alignment = TextAlignmentOptions.Center;
+        txt.color = Color.white;
         RectTransform rt = txt.rectTransform;
         rt.anchorMin = Vector2.zero;
         rt.anchorMax = Vector2.one;
